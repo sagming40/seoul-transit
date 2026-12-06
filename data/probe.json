@@ -1,0 +1,1652 @@
+[
+ {
+  "oa": "OA-15262",
+  "title": "서울시 버스노선 기본정보 항목정보",
+  "group": "버스운행정보",
+  "service": "busRoute",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 720,
+  "fields": [
+   "RTE_NM",
+   "RTE_ID"
+  ],
+  "rows": [
+   {
+    "RTE_NM": "0017",
+    "RTE_ID": "100100124"
+   },
+   {
+    "RTE_NM": "01A",
+    "RTE_ID": "100100001"
+   },
+   {
+    "RTE_NM": "01B",
+    "RTE_ID": "106000004"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15067",
+  "title": "서울시 버스정류소 위치정보",
+  "group": "버스운행정보",
+  "service": "busStopLocationXyInfo",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 11223,
+  "fields": [
+   "STOPS_NO",
+   "STOPS_NM",
+   "XCRD",
+   "YCRD",
+   "NODE_ID",
+   "STOPS_TYPE"
+  ],
+  "rows": [
+   {
+    "STOPS_NO": "123000689",
+    "STOPS_NM": "한강버스.잠실선착장",
+    "XCRD": "127.084778",
+    "YCRD": "37.518944",
+    "NODE_ID": "00001",
+    "STOPS_TYPE": "한강선착장"
+   },
+   {
+    "STOPS_NO": "104000315",
+    "STOPS_NM": "한강버스.뚝섬선착장",
+    "XCRD": "127.0664722",
+    "YCRD": "37.5286945",
+    "NODE_ID": "00002",
+    "STOPS_TYPE": "한강선착장"
+   },
+   {
+    "STOPS_NO": "103000517",
+    "STOPS_NM": "한강버스.옥수선착장",
+    "XCRD": "127.0180556",
+    "YCRD": "37.53875",
+    "NODE_ID": "00003",
+    "STOPS_TYPE": "한강선착장"
+   }
+  ]
+ },
+ {
+  "oa": "OA-1095",
+  "title": "서울시 버스 노선 정보 조회",
+  "group": "버스운행정보",
+  "service": "busRteInfo",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 83519,
+  "fields": [
+   "ROUTE_ID",
+   "RTE_NM",
+   "SN",
+   "NODE_ID",
+   "ARS_ID",
+   "STATION_NM",
+   "XCRD",
+   "YCRD"
+  ],
+  "rows": [
+   {
+    "ROUTE_ID": "100100026",
+    "RTE_NM": "147",
+    "SN": "1",
+    "NODE_ID": "110000384",
+    "ARS_ID": "11486",
+    "STATION_NM": "월계동진아교통",
+    "XCRD": "127.06447",
+    "YCRD": "37.627618"
+   },
+   {
+    "ROUTE_ID": "100100148",
+    "RTE_NM": "1132",
+    "SN": "1",
+    "NODE_ID": "110000384",
+    "ARS_ID": "11486",
+    "STATION_NM": "월계동진아교통",
+    "XCRD": "127.06447",
+    "YCRD": "37.627618"
+   },
+   {
+    "ROUTE_ID": "100100150",
+    "RTE_NM": "1135",
+    "SN": "1",
+    "NODE_ID": "110000384",
+    "ARS_ID": "11486",
+    "STATION_NM": "월계동진아교통",
+    "XCRD": "127.06447",
+    "YCRD": "37.627618"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13291",
+  "title": "서울시 실시간 도로 소통 정보",
+  "group": "실시간도로소통정보",
+  "service": "TrafficInfo",
+  "tail": "1220003800",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 1,
+  "fields": [
+   "link_id",
+   "prcs_spd",
+   "prcs_trv_time"
+  ],
+  "rows": [
+   {
+    "link_id": "1220003800",
+    "prcs_spd": "20",
+    "prcs_trv_time": "540"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15059",
+  "title": "서울시 소통 돌발 도로 분류 정보",
+  "group": "실시간도로소통정보",
+  "service": "roadFuncTypeInfo",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 509,
+  "fields": [
+   "ROAD_CODE",
+   "ROAD_NM",
+   "FUNC_CODE",
+   "FUNC_NM"
+  ],
+  "rows": [
+   {
+    "ROAD_CODE": "536",
+    "ROAD_NM": "강남순환로",
+    "FUNC_CODE": "2",
+    "FUNC_NM": "도시고속도로"
+   },
+   {
+    "ROAD_CODE": "14",
+    "ROAD_NM": "강변북로",
+    "FUNC_CODE": "2",
+    "FUNC_NM": "도시고속도로"
+   },
+   {
+    "ROAD_CODE": "26",
+    "ROAD_NM": "경부고속도로",
+    "FUNC_CODE": "2",
+    "FUNC_NM": "도시고속도로"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15060",
+  "title": "서울시 교통소통 서비스링크 보간점 정보",
+  "group": "실시간도로소통정보",
+  "service": "trafficSvcLinkInfo",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 45274,
+  "fields": [
+   "LINK_ID",
+   "VER_SEQ",
+   "GRS80TM_X",
+   "GRS80TM_Y"
+  ],
+  "rows": [
+   {
+    "LINK_ID": "1000000100",
+    "VER_SEQ": "1",
+    "GRS80TM_X": "197521 ",
+    "GRS80TM_Y": "452291 "
+   },
+   {
+    "LINK_ID": "1000000100",
+    "VER_SEQ": "2",
+    "GRS80TM_X": "197476 ",
+    "GRS80TM_Y": "452271 "
+   },
+   {
+    "LINK_ID": "1000000100",
+    "VER_SEQ": "3",
+    "GRS80TM_X": "197396 ",
+    "GRS80TM_Y": "452205 "
+   }
+  ]
+ },
+ {
+  "oa": "OA-15061",
+  "title": "서울시 교통소통 표준링크 매핑정보",
+  "group": "실시간도로소통정보",
+  "service": "trafficMlrdLinkInfo",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 11535,
+  "fields": [
+   "SRVC_LINK_ID",
+   "STD_LINK_NUM",
+   "STD_LINK_ID"
+  ],
+  "rows": [
+   {
+    "SRVC_LINK_ID": "1000000100",
+    "STD_LINK_NUM": "1",
+    "STD_LINK_ID": "1000022501"
+   },
+   {
+    "SRVC_LINK_ID": "1000000100",
+    "STD_LINK_NUM": "2",
+    "STD_LINK_ID": "1000022502"
+   },
+   {
+    "SRVC_LINK_ID": "1000000200",
+    "STD_LINK_NUM": "1",
+    "STD_LINK_ID": "1000022401"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13306",
+  "title": "서울시 소통 돌발 교통 권역 정보",
+  "group": "실시간도로소통정보",
+  "service": "RegionInfo",
+  "tail": "",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 5,
+  "fields": [
+   "reg_cd",
+   "reg_name"
+  ],
+  "rows": [
+   {
+    "reg_cd": "100",
+    "reg_name": "종로구"
+   },
+   {
+    "reg_cd": "101",
+    "reg_name": "중구"
+   },
+   {
+    "reg_cd": "102",
+    "reg_name": "용산구"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13311",
+  "title": "서울시 소통 돌발 링크 Vertex 정보",
+  "group": "실시간도로소통정보",
+  "service": "LinkVerInfo",
+  "tail": "1220003800",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 5,
+  "fields": [
+   "link_id",
+   "ver_seq",
+   "grs80tm_x",
+   "grs80tm_y"
+  ],
+  "rows": [
+   {
+    "link_id": "1220003800",
+    "ver_seq": "1",
+    "grs80tm_x": "205578",
+    "grs80tm_y": "446923"
+   },
+   {
+    "link_id": "1220003800",
+    "ver_seq": "2",
+    "grs80tm_x": "205590",
+    "grs80tm_y": "446895"
+   },
+   {
+    "link_id": "1220003800",
+    "ver_seq": "3",
+    "grs80tm_x": "205604",
+    "grs80tm_y": "446872"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13308",
+  "title": "서울시 소통 돌발 도로 정보",
+  "group": "실시간도로소통정보",
+  "service": "RoadInfo",
+  "tail": "02/",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 5,
+  "fields": [
+   "road_div_cd",
+   "axis_cd",
+   "axis_name"
+  ],
+  "rows": [
+   {
+    "road_div_cd": "02",
+    "axis_cd": "124",
+    "axis_name": "동부간선도로"
+   },
+   {
+    "road_div_cd": "02",
+    "axis_cd": "14",
+    "axis_name": "강변북로"
+   },
+   {
+    "road_div_cd": "02",
+    "axis_cd": "26",
+    "axis_name": "경부고속도로"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13314",
+  "title": "서울시 교통량 지점 정보",
+  "group": "실시간도로소통정보",
+  "service": "SpotInfo",
+  "tail": "",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 5,
+  "fields": [
+   "spot_num",
+   "spot_nm",
+   "grs80tm_x",
+   "grs80tm_y"
+  ],
+  "rows": [
+   {
+    "spot_num": "B-32",
+    "spot_nm": "올림픽대로(개화IC)",
+    "grs80tm_x": "183484",
+    "grs80tm_y": "454270"
+   },
+   {
+    "spot_num": "C-02",
+    "spot_nm": "월드컵대교",
+    "grs80tm_x": "189882",
+    "grs80tm_y": "450789"
+   },
+   {
+    "spot_num": "F-01",
+    "spot_nm": "올림픽대로",
+    "grs80tm_x": "197646",
+    "grs80tm_y": "445188"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13312",
+  "title": "서울시 돌발 유형 코드 정보",
+  "group": "실시간도로소통정보",
+  "service": "AccMainCode",
+  "tail": "",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 5,
+  "fields": [
+   "acc_type",
+   "acc_type_nm"
+  ],
+  "rows": [
+   {
+    "acc_type": "A01",
+    "acc_type_nm": "교통사고"
+   },
+   {
+    "acc_type": "A02",
+    "acc_type_nm": "차량고장"
+   },
+   {
+    "acc_type": "A03",
+    "acc_type_nm": "보행사고"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13309",
+  "title": "서울시 소통 돌발 도로별 링크 정보",
+  "group": "실시간도로소통정보",
+  "service": "LinkWithLoad",
+  "tail": "204/",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 5,
+  "fields": [
+   "axis_cd",
+   "axis_dir",
+   "link_seq",
+   "link_id"
+  ],
+  "rows": [
+   {
+    "axis_cd": "204",
+    "axis_dir": "상행",
+    "link_seq": "1",
+    "link_id": "1220005000"
+   },
+   {
+    "axis_cd": "204",
+    "axis_dir": "상행",
+    "link_seq": "2",
+    "link_id": "1220003800"
+   },
+   {
+    "axis_cd": "204",
+    "axis_dir": "상행",
+    "link_seq": "3",
+    "link_id": "1220002500"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13307",
+  "title": "서울시 소통 돌발 도로 분류 정보",
+  "group": "실시간도로소통정보",
+  "service": "RoadDivInfo",
+  "tail": "",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 4,
+  "fields": [
+   "road_div_cd",
+   "road_div_nm"
+  ],
+  "rows": [
+   {
+    "road_div_cd": "02",
+    "road_div_nm": "도시고속도로"
+   },
+   {
+    "road_div_cd": "03",
+    "road_div_nm": "주간선도로"
+   },
+   {
+    "road_div_cd": "04",
+    "road_div_nm": "보조간선도로"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13316",
+  "title": "서울시 교통량 이력 정보",
+  "group": "실시간도로소통정보",
+  "service": "VolInfo",
+  "tail": "A-01/20160301/12/",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 4,
+  "fields": [
+   "spot_num",
+   "ymd",
+   "hh",
+   "io_type",
+   "lane_num",
+   "vol"
+  ],
+  "rows": [
+   {
+    "spot_num": "A-01",
+    "ymd": "20160301",
+    "hh": "12",
+    "io_type": "1",
+    "lane_num": "1",
+    "vol": "807"
+   },
+   {
+    "spot_num": "A-01",
+    "ymd": "20160301",
+    "hh": "12",
+    "io_type": "1",
+    "lane_num": "2",
+    "vol": "972"
+   },
+   {
+    "spot_num": "A-01",
+    "ymd": "20160301",
+    "hh": "12",
+    "io_type": "2",
+    "lane_num": "3",
+    "vol": "796"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13310",
+  "title": "서울시 소통 돌발 링크 정보",
+  "group": "실시간도로소통정보",
+  "service": "LinkInfo",
+  "tail": "1220003800/",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 1,
+  "fields": [
+   "link_id",
+   "road_name",
+   "st_node_nm",
+   "ed_node_nm",
+   "map_dist",
+   "reg_cd"
+  ],
+  "rows": [
+   {
+    "link_id": "1220003800",
+    "road_name": "분당수서로",
+    "st_node_nm": "청담대교남단",
+    "ed_node_nm": "탄천IC진출(동부간선도로)",
+    "map_dist": "2999",
+    "reg_cd": "122"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13315",
+  "title": "서울시 실시간 돌발 정보",
+  "group": "실시간도로소통정보",
+  "service": "AccInfo",
+  "tail": "",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 5,
+  "fields": [
+   "acc_id",
+   "occr_date",
+   "occr_time",
+   "exp_clr_date",
+   "exp_clr_time",
+   "acc_type",
+   "acc_dtype",
+   "link_id",
+   "grs80tm_x",
+   "grs80tm_y",
+   "acc_info",
+   "acc_road_code"
+  ],
+  "rows": [
+   {
+    "acc_id": "1071788",
+    "occr_date": "20260407",
+    "occr_time": "1000",
+    "exp_clr_date": "20270301",
+    "exp_clr_time": "000000",
+    "acc_type": "A04",
+    "acc_dtype": "04B01",
+    "link_id": "1220031600",
+    "grs80tm_x": "206076.7132692197",
+    "grs80tm_y": "446245.6950463236",
+    "acc_info": "탄천나들목 및 봉은교 구조개선공사\r-일시 : 26.4.7(화)10:00~27.2.28(일) 23:59\r-장소 : 봉은교\r-통제 : 양방향 전면통제 ",
+    "acc_road_code": "009"
+   },
+   {
+    "acc_id": "1071792",
+    "occr_date": "20260407",
+    "occr_time": "1000",
+    "exp_clr_date": "20300504",
+    "exp_clr_time": "000000",
+    "acc_type": "A04",
+    "acc_dtype": "04B01",
+    "link_id": "1230029600",
+    "grs80tm_x": "206163.4066056019",
+    "grs80tm_y": "446427.4506882597",
+    "acc_info": "탄천나들목 및 봉은교 구조개선공사\r-일시 : 26.4.7.(화) 10:00~30.5.3.(금) 23:59\r- 장소 : 탄천나들목밑 탄천동로 본선\r- 통제 : 양방향 전면통제 ",
+    "acc_road_code": "009"
+   },
+   {
+    "acc_id": "1114249",
+    "occr_date": "20261206",
+    "occr_time": "160400",
+    "exp_clr_date": "20261206",
+    "exp_clr_time": "180000",
+    "acc_type": "A04",
+    "acc_dtype": "04B01",
+    "link_id": "1180004100",
+    "grs80tm_x": "191458.127981",
+    "grs80tm_y": "448560.408591",
+    "acc_info": " 올림픽대로 (양화대교남단 → 여의하류IC) 4차로 시설물보수",
+    "acc_road_code": "010"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13313",
+  "title": "서울시 돌발 세부유형 코드 정보",
+  "group": "실시간도로소통정보",
+  "service": "AccSubCode",
+  "tail": "",
+  "format": "xml",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 5,
+  "fields": [
+   "acc_dtype",
+   "acc_dtype_nm"
+  ],
+  "rows": [
+   {
+    "acc_dtype": "02B01",
+    "acc_dtype_nm": "차량고장"
+   },
+   {
+    "acc_dtype": "01B01",
+    "acc_dtype_nm": "추돌사고"
+   },
+   {
+    "acc_dtype": "01B03",
+    "acc_dtype_nm": "전복사고"
+   }
+  ]
+ },
+ {
+  "oa": "OA-12764",
+  "title": "서울시 지하철 실시간 도착정보",
+  "group": "지하철 운행정보",
+  "service": "realtimeStationArrival",
+  "tail": "서울",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다.",
+  "total": 19,
+  "fields": [
+   "beginRow",
+   "endRow",
+   "curPage",
+   "pageRow",
+   "totalCount",
+   "rowNum",
+   "selectedCount",
+   "subwayId",
+   "subwayNm",
+   "updnLine",
+   "trainLineNm",
+   "subwayHeading",
+   "statnFid",
+   "statnTid",
+   "statnId",
+   "statnNm",
+   "trainCo",
+   "trnsitCo",
+   "ordkey",
+   "subwayList",
+   "statnList",
+   "btrainSttus",
+   "barvlDt",
+   "btrainNo",
+   "bstatnId",
+   "bstatnNm",
+   "recptnDt",
+   "arvlMsg2",
+   "arvlMsg3",
+   "arvlCd",
+   "lstcarAt"
+  ],
+  "rows": [
+   {
+    "beginRow": null,
+    "endRow": null,
+    "curPage": null,
+    "pageRow": null,
+    "totalCount": 19,
+    "rowNum": 1,
+    "selectedCount": 5,
+    "subwayId": "1065",
+    "subwayNm": null,
+    "updnLine": "상행",
+    "trainLineNm": "검암행 - 공덕방면",
+    "subwayHeading": null,
+    "statnFid": "1065006502",
+    "statnTid": "1065006501",
+    "statnId": "1065006501",
+    "statnNm": "서울",
+    "trainCo": null,
+    "trnsitCo": "4",
+    "ordkey": "01000검암0",
+    "subwayList": "1001,1004,1063,1065",
+    "statnList": "1001000133,1004000426,1063080313,1065006501",
+    "btrainSttus": "일반",
+    "barvlDt": "0",
+    "btrainNo": "A3027",
+    "bstatnId": "1065006507",
+    "bstatnNm": "검암",
+    "recptnDt": "2026-12-06 17:29:04",
+    "arvlMsg2": "서울 도착",
+    "arvlMsg3": "서울",
+    "arvlCd": "1",
+    "lstcarAt": "0"
+   },
+   {
+    "beginRow": null,
+    "endRow": null,
+    "curPage": null,
+    "pageRow": null,
+    "totalCount": 19,
+    "rowNum": 2,
+    "selectedCount": 5,
+    "subwayId": "1001",
+    "subwayNm": null,
+    "updnLine": "상행",
+    "trainLineNm": "의정부행 - 시청방면",
+    "subwayHeading": null,
+    "statnFid": "1001000134",
+    "statnTid": "1001000132",
+    "statnId": "1001000133",
+    "statnNm": "서울",
+    "trainCo": null,
+    "trnsitCo": "4",
+    "ordkey": "01000의정부0",
+    "subwayList": "1001,1004,1063,1065",
+    "statnList": "1001000133,1004000426,1063080313,1065006501",
+    "btrainSttus": "일반",
+    "barvlDt": "0",
+    "btrainNo": "0134",
+    "bstatnId": "1001000110",
+    "bstatnNm": "의정부",
+    "recptnDt": "2026-12-06 17:32:35",
+    "arvlMsg2": "서울 출발",
+    "arvlMsg3": "서울",
+    "arvlCd": "2",
+    "lstcarAt": "0"
+   },
+   {
+    "beginRow": null,
+    "endRow": null,
+    "curPage": null,
+    "pageRow": null,
+    "totalCount": 19,
+    "rowNum": 3,
+    "selectedCount": 5,
+    "subwayId": "1004",
+    "subwayNm": null,
+    "updnLine": "상행",
+    "trainLineNm": "진접행 - 회현방면",
+    "subwayHeading": null,
+    "statnFid": "1004000427",
+    "statnTid": "1004000425",
+    "statnId": "1004000426",
+    "statnNm": "서울",
+    "trainCo": null,
+    "trnsitCo": "4",
+    "ordkey": "01001진접0",
+    "subwayList": "1001,1004,1063,1065",
+    "statnList": "1001000133,1004000426,1063080313,1065006501",
+    "btrainSttus": "일반",
+    "barvlDt": "120",
+    "btrainNo": "4126",
+    "bstatnId": "1004000405",
+    "bstatnNm": "진접",
+    "recptnDt": "2026-12-06 17:33:00",
+    "arvlMsg2": "전역 도착",
+    "arvlMsg3": "숙대입구",
+    "arvlCd": "5",
+    "lstcarAt": "0"
+   }
+  ]
+ },
+ {
+  "oa": "OA-12601",
+  "title": "서울시 지하철 실시간 열차 위치정보",
+  "group": "지하철 운행정보",
+  "service": "realtimePosition",
+  "tail": "1호선",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다.",
+  "total": 80,
+  "fields": [
+   "beginRow",
+   "endRow",
+   "curPage",
+   "pageRow",
+   "totalCount",
+   "rowNum",
+   "selectedCount",
+   "subwayId",
+   "subwayNm",
+   "statnId",
+   "statnNm",
+   "trainNo",
+   "lastRecptnDt",
+   "recptnDt",
+   "updnLine",
+   "statnTid",
+   "statnTnm",
+   "trainSttus",
+   "directAt",
+   "lstcarAt"
+  ],
+  "rows": [
+   {
+    "beginRow": null,
+    "endRow": null,
+    "curPage": null,
+    "pageRow": null,
+    "totalCount": 80,
+    "rowNum": 1,
+    "selectedCount": 5,
+    "subwayId": "1001",
+    "subwayNm": "1호선",
+    "statnId": "1001080163",
+    "statnNm": "서정리",
+    "trainNo": "1937",
+    "lastRecptnDt": "20261206",
+    "recptnDt": "2026-12-06 17:28:41",
+    "updnLine": "1",
+    "statnTid": "1001080169",
+    "statnTnm": "천안",
+    "trainSttus": "1",
+    "directAt": "1",
+    "lstcarAt": "0"
+   },
+   {
+    "beginRow": null,
+    "endRow": null,
+    "curPage": null,
+    "pageRow": null,
+    "totalCount": 80,
+    "rowNum": 2,
+    "selectedCount": 5,
+    "subwayId": "1001",
+    "subwayNm": "1호선",
+    "statnId": "1001000119",
+    "statnNm": "광운대",
+    "trainNo": "0460",
+    "lastRecptnDt": "20261206",
+    "recptnDt": "2026-12-06 17:28:46",
+    "updnLine": "0",
+    "statnTid": "1001000119",
+    "statnTnm": "광운대",
+    "trainSttus": "1",
+    "directAt": "0",
+    "lstcarAt": "0"
+   },
+   {
+    "beginRow": null,
+    "endRow": null,
+    "curPage": null,
+    "pageRow": null,
+    "totalCount": 80,
+    "rowNum": 3,
+    "selectedCount": 5,
+    "subwayId": "1001",
+    "subwayNm": "1호선",
+    "statnId": "1001001003",
+    "statnNm": "연천",
+    "trainNo": "0169",
+    "lastRecptnDt": "20261206",
+    "recptnDt": "2026-12-06 17:28:48",
+    "updnLine": "1",
+    "statnTid": "1001000161",
+    "statnTnm": "인천",
+    "trainSttus": "1",
+    "directAt": "0",
+    "lstcarAt": "0"
+   }
+  ]
+ },
+ {
+  "oa": "OA-21212",
+  "title": "서울시 지하철역 엘리베이터 위치정보",
+  "group": "지하철역정보",
+  "service": "tbTraficElvtr",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 552,
+  "fields": [
+   "NODE_TYPE",
+   "NODE_WKT",
+   "NODE_ID",
+   "NODE_TYPE_CD",
+   "SGG_CD",
+   "SGG_NM",
+   "EMD_CD",
+   "EMD_NM",
+   "SBWY_STN_CD",
+   "SBWY_STN_NM"
+  ],
+  "rows": [
+   {
+    "NODE_TYPE": "NODE",
+    "NODE_WKT": "POINT(127.01744971746365 37.57329704981851)",
+    "NODE_ID": 212659.0,
+    "NODE_TYPE_CD": "0",
+    "SGG_CD": "1111000000",
+    "SGG_NM": "종로구",
+    "EMD_CD": "1111017500",
+    "EMD_NM": "숭인동",
+    "SBWY_STN_CD": "268",
+    "SBWY_STN_NM": "동묘앞"
+   },
+   {
+    "NODE_TYPE": "NODE",
+    "NODE_WKT": "POINT(127.01505874969273 37.57992200287952)",
+    "NODE_ID": 167351.0,
+    "NODE_TYPE_CD": "1",
+    "SGG_CD": "1111000000",
+    "SGG_NM": "종로구",
+    "EMD_CD": "1111017400",
+    "EMD_NM": "창신동",
+    "SBWY_STN_CD": "270",
+    "SBWY_STN_NM": "창신"
+   },
+   {
+    "NODE_TYPE": "NODE",
+    "NODE_WKT": "POINT(126.98515892357797 37.57622646659184)",
+    "NODE_ID": 211632.0,
+    "NODE_TYPE_CD": "0",
+    "SGG_CD": "1111000000",
+    "SGG_NM": "종로구",
+    "EMD_CD": "1111013400",
+    "EMD_NM": "경운동",
+    "SBWY_STN_CD": "269",
+    "SBWY_STN_NM": "안국"
+   }
+  ]
+ },
+ {
+  "oa": "OA-21213",
+  "title": "서울시 지하철역 연계 지하도 공간정보",
+  "group": "지하철역정보",
+  "service": "tbTraficUndpass",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 6563,
+  "fields": [
+   "NODE_TYPE",
+   "NODE_WKT",
+   "NODE_ID",
+   "NODE_TYPE_CD",
+   "LNKG_WKT",
+   "LNKG_ID",
+   "LNKG_TYPE_CD",
+   "BGNG_LNKG_ID",
+   "END_LNKG_ID",
+   "LNKG_LEN",
+   "SGG_CD",
+   "SGG_NM",
+   "EMD_CD",
+   "EMD_NM",
+   "SBWY_STN_CD",
+   "SBWY_STN_NM",
+   "LIFT",
+   "ELVT"
+  ],
+  "rows": [
+   {
+    "NODE_TYPE": "LINK",
+    "NODE_WKT": "",
+    "NODE_ID": 0.0,
+    "NODE_TYPE_CD": "",
+    "LNKG_WKT": "LINESTRING(126.99965918179605 37.57100628699029,126.99947407701845 37.57099268615978)",
+    "LNKG_ID": 23415.0,
+    "LNKG_TYPE_CD": "1000",
+    "BGNG_LNKG_ID": 211792.0,
+    "END_LNKG_ID": 211901.0,
+    "LNKG_LEN": 16.422,
+    "SGG_CD": "1111000000",
+    "SGG_NM": "종로구",
+    "EMD_CD": "1111016100",
+    "EMD_NM": "종로4가",
+    "SBWY_STN_CD": "266",
+    "SBWY_STN_NM": "종로5가",
+    "LIFT": "0",
+    "ELVT": "0"
+   },
+   {
+    "NODE_TYPE": "NODE",
+    "NODE_WKT": "POINT(127.01748045507496 37.573626710362454)",
+    "NODE_ID": 14168.0,
+    "NODE_TYPE_CD": "1",
+    "LNKG_WKT": "",
+    "LNKG_ID": 0.0,
+    "LNKG_TYPE_CD": "",
+    "BGNG_LNKG_ID": 0.0,
+    "END_LNKG_ID": 0.0,
+    "LNKG_LEN": 0.0,
+    "SGG_CD": "1111000000",
+    "SGG_NM": "종로구",
+    "EMD_CD": "1111017500",
+    "EMD_NM": "숭인동",
+    "SBWY_STN_CD": "268",
+    "SBWY_STN_NM": "동묘앞",
+    "LIFT": "0",
+    "ELVT": "0"
+   },
+   {
+    "NODE_TYPE": "NODE",
+    "NODE_WKT": "POINT(126.96707361117622 37.56626191403536)",
+    "NODE_ID": 213768.0,
+    "NODE_TYPE_CD": "0",
+    "LNKG_WKT": "",
+    "LNKG_ID": 0.0,
+    "LNKG_TYPE_CD": "",
+    "BGNG_LNKG_ID": 0.0,
+    "END_LNKG_ID": 0.0,
+    "LNKG_LEN": 0.0,
+    "SGG_CD": "1111000000",
+    "SGG_NM": "종로구",
+    "EMD_CD": "1111017700",
+    "EMD_NM": "평동",
+    "SBWY_STN_CD": "151",
+    "SBWY_STN_NM": "서대문",
+    "LIFT": "0",
+    "ELVT": "0"
+   }
+  ]
+ },
+ {
+  "oa": "OA-21211",
+  "title": "서울시 지하철 출입구 리프트 위치정보",
+  "group": "지하철역정보",
+  "service": "tbTraficEntrcLft",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 83,
+  "fields": [
+   "NODE_TYPE",
+   "NODE_WKT",
+   "NODE_ID",
+   "NODE_TYPE_CD",
+   "SGG_CD",
+   "SGG_NM",
+   "EMD_CD",
+   "EMD_NM",
+   "SBWY_STN_CD",
+   "SBWY_STN_NM"
+  ],
+  "rows": [
+   {
+    "NODE_TYPE": "NODE",
+    "NODE_WKT": "POINT(126.98885283301232 37.57245082068118)",
+    "NODE_ID": 211639.0,
+    "NODE_TYPE_CD": "1",
+    "SGG_CD": "1111000000",
+    "SGG_NM": "종로구",
+    "EMD_CD": "1111013700",
+    "EMD_NM": "낙원동",
+    "SBWY_STN_CD": "265",
+    "SBWY_STN_NM": "종로3가"
+   },
+   {
+    "NODE_TYPE": "NODE",
+    "NODE_WKT": "POINT(126.99185052385326 37.572669886627445)",
+    "NODE_ID": 137497.0,
+    "NODE_TYPE_CD": "1",
+    "SGG_CD": "1111000000",
+    "SGG_NM": "종로구",
+    "EMD_CD": "1111015100",
+    "EMD_NM": "묘동",
+    "SBWY_STN_CD": "265",
+    "SBWY_STN_NM": "종로3가"
+   },
+   {
+    "NODE_TYPE": "NODE",
+    "NODE_WKT": "POINT(127.01587272865775 37.57169713324989)",
+    "NODE_ID": 99451.0,
+    "NODE_TYPE_CD": "1",
+    "SGG_CD": "1111000000",
+    "SGG_NM": "종로구",
+    "EMD_CD": "1111017500",
+    "EMD_NM": "숭인동",
+    "SBWY_STN_CD": "268",
+    "SBWY_STN_NM": "동묘앞"
+   }
+  ]
+ },
+ {
+  "oa": "OA-12036",
+  "title": "서울교통공사_역명의 유래",
+  "group": "지하철역정보",
+  "service": "TbSeoulmetroStOrigin",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 274,
+  "fields": [
+   "SUBW_ID",
+   "STTN",
+   "SBWY_ROUT_LN",
+   "STTN_ORGN"
+  ],
+  "rows": [
+   {
+    "SUBW_ID": "2518",
+    "STTN": "화곡",
+    "SBWY_ROUT_LN": "05호선",
+    "STTN_ORGN": "예로부터 땅이 기름져 벼가 잘되는 마을이라 하여 붙여진 이름으로 누렇게 익은 벼가 황금물결의 계곡처럼 물결치는 풍경을 이루었다고 하여 유래됨"
+   },
+   {
+    "SUBW_ID": "2530",
+    "STTN": "공덕",
+    "SBWY_ROUT_LN": "05호선",
+    "STTN_ORGN": "우리말로 좀 높은 곳을 \"더기\" 또는 \"덕\", \"언덕\"으로 호칭하는데 공덕동 일대는 대개 만리현, 아현, 대현 등 고개마루에서 서남쪽으로 펼쳐 내려간 언덕진 지대이기 때문에 이지역을 옛날에 우리말로 \"큰더기\",\"큰덕이\",\"큰덕\"으로 불려지던 것이 당시 음이 비슷한 한자의 공덕(孔德)으로 된 것으로 보여진다."
+   },
+   {
+    "SUBW_ID": "2624",
+    "STTN": "상수",
+    "SBWY_ROUT_LN": "06호선",
+    "STTN_ORGN": "상수동의 옛 지명은 서강방 수일리계였는데 한일합방 후 서강면 상수일리가 되었다가 상수동으로 개칭되어 오늘에 이르렀으며, 상수동이란 동명은 강가의 마을 중에서 가장 위쪽에 있다해서 붙여진 이름이다"
+   }
+  ]
+ },
+ {
+  "oa": "OA-12035",
+  "title": "서울교통공사_역주소 및 전화번호",
+  "group": "지하철역정보",
+  "service": "StationAdresTelno",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 289,
+  "fields": [
+   "SBWY_ROUT_LN",
+   "SBWY_STNS_NM",
+   "OLD_ADDR",
+   "ROAD_NM_ADDR",
+   "TELNO"
+  ],
+  "rows": [
+   {
+    "SBWY_ROUT_LN": "1호선",
+    "SBWY_STNS_NM": "서울",
+    "OLD_ADDR": "서울특별시 중구 남대문로5가 73-6 서울역(1호선)",
+    "ROAD_NM_ADDR": "서울특별시 중구 세종대로 지하2(남대문로 5가)",
+    "TELNO": "02-6110-1331"
+   },
+   {
+    "SBWY_ROUT_LN": "1호선",
+    "SBWY_STNS_NM": "시청",
+    "OLD_ADDR": "서울특별시 중구 정동 5-5 시청역(1호선)",
+    "ROAD_NM_ADDR": "서울특별시 중구 세종대로 지하101(정동)",
+    "TELNO": "02-6110-1321"
+   },
+   {
+    "SBWY_ROUT_LN": "1호선",
+    "SBWY_STNS_NM": "종각",
+    "OLD_ADDR": "서울특별시 종로구 종로1가 54 종각역(1호선)",
+    "ROAD_NM_ADDR": "서울특별시 종로구 종로 지하55(종로1가)",
+    "TELNO": "02-6110-1311"
+   }
+  ]
+ },
+ {
+  "oa": "OA-101",
+  "title": "서울교통공사_역코드로 지하철 열차 시간표 검색",
+  "group": "지하철역정보",
+  "service": "SearchSTNTimeTableByIDService",
+  "tail": "0309/1/1/",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 120,
+  "fields": [
+   "LINE_NUM",
+   "FR_CODE",
+   "STATION_CD",
+   "STATION_NM",
+   "TRAIN_NO",
+   "ARRIVETIME",
+   "LEFTTIME",
+   "ORIGINSTATION",
+   "DESTSTATION",
+   "SUBWAYSNAME",
+   "SUBWAYENAME",
+   "WEEK_TAG",
+   "INOUT_TAG",
+   "FL_FLAG",
+   "DESTSTATION2",
+   "EXPRESS_YN",
+   "BRANCH_LINE"
+  ],
+  "rows": [
+   {
+    "LINE_NUM": "03호선",
+    "FR_CODE": "319",
+    "STATION_CD": "0309",
+    "STATION_NM": "지축",
+    "TRAIN_NO": "3012",
+    "ARRIVETIME": "05:59:00",
+    "LEFTTIME": "05:59:30",
+    "ORIGINSTATION": "0323",
+    "DESTSTATION": "1958",
+    "SUBWAYSNAME": "약수",
+    "SUBWAYENAME": "대화",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1",
+    "FL_FLAG": "",
+    "DESTSTATION2": "",
+    "EXPRESS_YN": "G",
+    "BRANCH_LINE": ""
+   },
+   {
+    "LINE_NUM": "03호선",
+    "FR_CODE": "319",
+    "STATION_CD": "0309",
+    "STATION_NM": "지축",
+    "TRAIN_NO": "3016",
+    "ARRIVETIME": "06:16:30",
+    "LEFTTIME": "06:17:00",
+    "ORIGINSTATION": "0334",
+    "DESTSTATION": "1958",
+    "SUBWAYSNAME": "도곡",
+    "SUBWAYENAME": "대화",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1",
+    "FL_FLAG": "",
+    "DESTSTATION2": "",
+    "EXPRESS_YN": "G",
+    "BRANCH_LINE": ""
+   },
+   {
+    "LINE_NUM": "03호선",
+    "FR_CODE": "319",
+    "STATION_CD": "0309",
+    "STATION_NM": "지축",
+    "TRAIN_NO": "3022",
+    "ARRIVETIME": "06:32:00",
+    "LEFTTIME": "06:32:30",
+    "ORIGINSTATION": "0339",
+    "DESTSTATION": "1958",
+    "SUBWAYSNAME": "수서",
+    "SUBWAYENAME": "대화",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1",
+    "FL_FLAG": "",
+    "DESTSTATION2": "",
+    "EXPRESS_YN": "G",
+    "BRANCH_LINE": ""
+   }
+  ]
+ },
+ {
+  "oa": "OA-15492",
+  "title": "서울교통공사_지하철 호선별 첫차와 막차 정보(전철역코드,외부코드)",
+  "group": "지하철역정보",
+  "service": "SearchFirstAndLastTrainbyLineServiceNew",
+  "tail": "01호선/1/1/",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 101,
+  "fields": [
+   "SBWY_ROUT_LN",
+   "UPLN_DNLN",
+   "DOW",
+   "SUBW_CD",
+   "OTSD_CD",
+   "STTN",
+   "FSTT_HRM",
+   "FSTT_DPTRE_STTN_CD",
+   "FSTT_ARVL_STTN_CD",
+   "FSTT_DPTRE_STTN",
+   "FSTT_ARVL_STTN",
+   "LSTTM_HRM",
+   "LSTTM_DPTRE_STTN_CD",
+   "LSTTM_ARVL_CD",
+   "LSTTM_DPTRE_STTN",
+   "LSTTM_ARVL_STTN"
+  ],
+  "rows": [
+   {
+    "SBWY_ROUT_LN": "01호선",
+    "UPLN_DNLN": "1",
+    "DOW": "1",
+    "SUBW_CD": "1913",
+    "OTSD_CD": "103",
+    "STTN": "동두천중앙",
+    "FSTT_HRM": "054600",
+    "FSTT_DPTRE_STTN_CD": "1019",
+    "FSTT_ARVL_STTN_CD": "1919",
+    "FSTT_DPTRE_STTN": "광운대",
+    "FSTT_ARVL_STTN": "연천",
+    "LSTTM_HRM": "242800",
+    "LSTTM_DPTRE_STTN_CD": "1812",
+    "LSTTM_ARVL_CD": "1916",
+    "LSTTM_DPTRE_STTN": "인천",
+    "LSTTM_ARVL_STTN": "소요산"
+   },
+   {
+    "SBWY_ROUT_LN": "01호선",
+    "UPLN_DNLN": "1",
+    "DOW": "1",
+    "SUBW_CD": "0156",
+    "OTSD_CD": "126",
+    "STTN": "신설동",
+    "FSTT_HRM": "053530",
+    "FSTT_DPTRE_STTN_CD": "1701",
+    "FSTT_ARVL_STTN_CD": "1915",
+    "FSTT_DPTRE_STTN": "구로",
+    "FSTT_ARVL_STTN": "동두천",
+    "LSTTM_HRM": "242430",
+    "LSTTM_DPTRE_STTN_CD": "1749",
+    "LSTTM_ARVL_CD": "0158",
+    "LSTTM_DPTRE_STTN": "서동탄",
+    "LSTTM_ARVL_STTN": "청량리"
+   },
+   {
+    "SBWY_ROUT_LN": "01호선",
+    "UPLN_DNLN": "1",
+    "DOW": "1",
+    "SUBW_CD": "1908",
+    "OTSD_CD": "108",
+    "STTN": "녹양",
+    "FSTT_HRM": "052800",
+    "FSTT_DPTRE_STTN_CD": "1019",
+    "FSTT_ARVL_STTN_CD": "1919",
+    "FSTT_DPTRE_STTN": "광운대",
+    "FSTT_ARVL_STTN": "연천",
+    "LSTTM_HRM": "241700",
+    "LSTTM_DPTRE_STTN_CD": "1812",
+    "LSTTM_ARVL_CD": "1909",
+    "LSTTM_DPTRE_STTN": "인천",
+    "LSTTM_ARVL_STTN": "양주"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15442",
+  "title": "서울교통공사_노선별 지하철역 정보",
+  "group": "지하철역정보",
+  "service": "SearchSTNBySubwayLineInfo",
+  "tail": "",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 799,
+  "fields": [
+   "STATION_CD",
+   "STATION_NM",
+   "STATION_NM_ENG",
+   "LINE_NUM",
+   "FR_CODE",
+   "STATION_NM_CHN",
+   "STATION_NM_JPN"
+  ],
+  "rows": [
+   {
+    "STATION_CD": "1707",
+    "STATION_NM": "명학",
+    "STATION_NM_ENG": "Myeonghak",
+    "LINE_NUM": "01호선",
+    "FR_CODE": "P148",
+    "STATION_NM_CHN": "鸣鹤",
+    "STATION_NM_JPN": "ミョンハク"
+   },
+   {
+    "STATION_CD": "1709",
+    "STATION_NM": "군포",
+    "STATION_NM_ENG": "Gunpo",
+    "LINE_NUM": "01호선",
+    "FR_CODE": "P150",
+    "STATION_NM_CHN": "军浦",
+    "STATION_NM_JPN": "クンポ"
+   },
+   {
+    "STATION_CD": "1815",
+    "STATION_NM": "부개",
+    "STATION_NM_ENG": "Bugae",
+    "LINE_NUM": "01호선",
+    "FR_CODE": "151",
+    "STATION_NM_CHN": "富开",
+    "STATION_NM_JPN": "プゲ"
+   }
+  ]
+ },
+ {
+  "oa": "OA-108",
+  "title": "서울교통공사_역외부코드로 지하철 막차 시간표 검색",
+  "group": "지하철역정보",
+  "service": "SearchLastTrainTimeByFRCodeService",
+  "tail": "122/1/1/",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 188,
+  "fields": [
+   "FR_CODE",
+   "STATION_CD",
+   "STATION_NM",
+   "SUBWAYENAME",
+   "LEFTTIME",
+   "WEEK_TAG",
+   "INOUT_TAG"
+  ],
+  "rows": [
+   {
+    "FR_CODE": "122",
+    "STATION_CD": "1016",
+    "STATION_NM": "외대앞",
+    "SUBWAYENAME": "광운대",
+    "LEFTTIME": "24:24:00",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1"
+   },
+   {
+    "FR_CODE": "122",
+    "STATION_CD": "1016",
+    "STATION_NM": "외대앞",
+    "SUBWAYENAME": "광운대",
+    "LEFTTIME": "24:16:30",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1"
+   },
+   {
+    "FR_CODE": "122",
+    "STATION_CD": "1016",
+    "STATION_NM": "외대앞",
+    "SUBWAYENAME": "창동",
+    "LEFTTIME": "24:10:00",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1"
+   }
+  ]
+ },
+ {
+  "oa": "OA-109",
+  "title": "서울시 역코드로 지하철 막차시간표 정보 검색",
+  "group": "지하철역정보",
+  "service": "SearchLastTrainTimeByIDService",
+  "tail": "1016/1/1/",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 188,
+  "fields": [
+   "FR_CODE",
+   "STATION_CD",
+   "STATION_NM",
+   "SUBWAYENAME",
+   "LEFTTIME",
+   "WEEK_TAG",
+   "INOUT_TAG",
+   "WORK_DTTM"
+  ],
+  "rows": [
+   {
+    "FR_CODE": "122",
+    "STATION_CD": "1016",
+    "STATION_NM": "외대앞",
+    "SUBWAYENAME": "광운대",
+    "LEFTTIME": "24:24:00",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1",
+    "WORK_DTTM": "2026-12-06 15:58:22.0"
+   },
+   {
+    "FR_CODE": "122",
+    "STATION_CD": "1016",
+    "STATION_NM": "외대앞",
+    "SUBWAYENAME": "광운대",
+    "LEFTTIME": "24:16:30",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1",
+    "WORK_DTTM": "2026-12-06 15:58:22.0"
+   },
+   {
+    "FR_CODE": "122",
+    "STATION_CD": "1016",
+    "STATION_NM": "외대앞",
+    "SUBWAYENAME": "창동",
+    "LEFTTIME": "24:10:00",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1",
+    "WORK_DTTM": "2026-12-06 15:58:22.0"
+   }
+  ]
+ },
+ {
+  "oa": "OA-110",
+  "title": "서울교통공사_역코드로 지하철 막차 시간표 검색",
+  "group": "지하철역정보",
+  "service": "SearchSTNTimeTableByFRCodeService",
+  "tail": "132/1/1/",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 244,
+  "fields": [
+   "LINE_NUM",
+   "FR_CODE",
+   "STATION_CD",
+   "STATION_NM",
+   "TRAIN_NO",
+   "ARRIVETIME",
+   "LEFTTIME",
+   "ORIGINSTATION",
+   "DESTSTATION",
+   "SUBWAYSNAME",
+   "SUBWAYENAME",
+   "WEEK_TAG",
+   "INOUT_TAG",
+   "FL_FLAG",
+   "DESTSTATION2",
+   "EXPRESS_YN",
+   "BRANCH_LINE"
+  ],
+  "rows": [
+   {
+    "LINE_NUM": "01호선",
+    "FR_CODE": "132",
+    "STATION_CD": "0151",
+    "STATION_NM": "시청",
+    "TRAIN_NO": "K802",
+    "ARRIVETIME": "05:22:30",
+    "LEFTTIME": "05:23:00",
+    "ORIGINSTATION": "1701",
+    "DESTSTATION": "1915",
+    "SUBWAYSNAME": "구로",
+    "SUBWAYENAME": "동두천",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1",
+    "FL_FLAG": "",
+    "DESTSTATION2": "",
+    "EXPRESS_YN": "G",
+    "BRANCH_LINE": ""
+   },
+   {
+    "LINE_NUM": "01호선",
+    "FR_CODE": "132",
+    "STATION_CD": "0151",
+    "STATION_NM": "시청",
+    "TRAIN_NO": "S902",
+    "ARRIVETIME": "05:26:00",
+    "LEFTTIME": "05:26:30",
+    "ORIGINSTATION": "0150",
+    "DESTSTATION": "1906",
+    "SUBWAYSNAME": "서울역",
+    "SUBWAYENAME": "의정부",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1",
+    "FL_FLAG": "",
+    "DESTSTATION2": "",
+    "EXPRESS_YN": "G",
+    "BRANCH_LINE": ""
+   },
+   {
+    "LINE_NUM": "01호선",
+    "FR_CODE": "132",
+    "STATION_CD": "0151",
+    "STATION_NM": "시청",
+    "TRAIN_NO": "K804",
+    "ARRIVETIME": "05:32:30",
+    "LEFTTIME": "05:33:00",
+    "ORIGINSTATION": "1701",
+    "DESTSTATION": "0158",
+    "SUBWAYSNAME": "구로",
+    "SUBWAYENAME": "청량리",
+    "WEEK_TAG": "1",
+    "INOUT_TAG": "1",
+    "FL_FLAG": "",
+    "DESTSTATION2": "",
+    "EXPRESS_YN": "G",
+    "BRANCH_LINE": ""
+   }
+  ]
+ },
+ {
+  "oa": "OA-121",
+  "title": "서울교통공사_역명 지하철역 검색",
+  "group": "지하철역정보",
+  "service": "SearchInfoBySubwayNameService",
+  "tail": "동대문역사문화공원/",
+  "format": "json",
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "total": 3,
+  "fields": [
+   "STATION_CD",
+   "STATION_NM",
+   "LINE_NUM",
+   "FR_CODE"
+  ],
+  "rows": [
+   {
+    "STATION_CD": "0205",
+    "STATION_NM": "동대문역사문화공원",
+    "LINE_NUM": "02호선",
+    "FR_CODE": "205"
+   },
+   {
+    "STATION_CD": "2537",
+    "STATION_NM": "동대문역사문화공원",
+    "LINE_NUM": "05호선",
+    "FR_CODE": "536"
+   },
+   {
+    "STATION_CD": "0422",
+    "STATION_NM": "동대문역사문화공원",
+    "LINE_NUM": "04호선",
+    "FR_CODE": "422"
+   }
+  ]
+ }
+]

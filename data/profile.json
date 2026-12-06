@@ -1,0 +1,1197 @@
+{
+ "AccMainCode": {
+  "rows": 13,
+  "fields": {
+   "acc_type": {
+    "empty_pct": 0.0,
+    "unique": 13,
+    "example": "A01"
+   },
+   "acc_type_nm": {
+    "empty_pct": 0.0,
+    "unique": 13,
+    "example": "교통사고"
+   }
+  }
+ },
+ "AccSubCode": {
+  "rows": 43,
+  "fields": {
+   "acc_dtype": {
+    "empty_pct": 0.0,
+    "unique": 43,
+    "example": "05B01"
+   },
+   "acc_dtype_nm": {
+    "empty_pct": 0.0,
+    "unique": 43,
+    "example": "소형낙하물"
+   }
+  }
+ },
+ "busRoute": {
+  "rows": 720,
+  "fields": {
+   "RTE_NM": {
+    "empty_pct": 0.0,
+    "unique": 720,
+    "example": "0017"
+   },
+   "RTE_ID": {
+    "empty_pct": 0.0,
+    "unique": 720,
+    "example": "100100124"
+   }
+  }
+ },
+ "busRteInfo": {
+  "rows": 83519,
+  "fields": {
+   "ROUTE_ID": {
+    "empty_pct": 0.0,
+    "unique": 720,
+    "example": "100100026"
+   },
+   "RTE_NM": {
+    "empty_pct": 0.0,
+    "unique": 721,
+    "example": "147"
+   },
+   "SN": {
+    "empty_pct": 0.0,
+    "unique": 188,
+    "example": "1"
+   },
+   "NODE_ID": {
+    "empty_pct": 0.0,
+    "unique": 12910,
+    "example": "110000384"
+   },
+   "ARS_ID": {
+    "empty_pct": 0.0,
+    "unique": 12861,
+    "example": "11486"
+   },
+   "STATION_NM": {
+    "empty_pct": 0.0,
+    "unique": 8584,
+    "example": "월계동진아교통"
+   },
+   "XCRD": {
+    "empty_pct": 0.0,
+    "unique": 12982,
+    "example": "127.06447"
+   },
+   "YCRD": {
+    "empty_pct": 0.0,
+    "unique": 12961,
+    "example": "37.627618"
+   }
+  }
+ },
+ "busStopLocationXyInfo": {
+  "rows": 11223,
+  "fields": {
+   "STOPS_NO": {
+    "empty_pct": 0.0,
+    "unique": 11223,
+    "example": "123000689"
+   },
+   "STOPS_NM": {
+    "empty_pct": 0.0,
+    "unique": 7395,
+    "example": "한강버스.잠실선착장"
+   },
+   "XCRD": {
+    "empty_pct": 0.0,
+    "unique": 11212,
+    "example": "127.084778"
+   },
+   "YCRD": {
+    "empty_pct": 0.0,
+    "unique": 11210,
+    "example": "37.518944"
+   },
+   "NODE_ID": {
+    "empty_pct": 0.0,
+    "unique": 11223,
+    "example": "00001"
+   },
+   "STOPS_TYPE": {
+    "empty_pct": 0.0,
+    "unique": 6,
+    "example": "한강선착장"
+   }
+  }
+ },
+ "CardBusStatisticsServiceNew": {
+  "rows": 41707,
+  "fields": {
+   "USE_YMD": {
+    "empty_pct": 0.0,
+    "unique": 1,
+    "example": "20261201"
+   },
+   "RTE_ID": {
+    "empty_pct": 0.0,
+    "unique": 684,
+    "example": "11110001"
+   },
+   "RTE_NO": {
+    "empty_pct": 0.0,
+    "unique": 669,
+    "example": "100"
+   },
+   "RTE_NM": {
+    "empty_pct": 0.0,
+    "unique": 684,
+    "example": "100번(하계동~용산구청)"
+   },
+   "STOPS_ID": {
+    "empty_pct": 0.0,
+    "unique": 12470,
+    "example": "100000003"
+   },
+   "STOPS_ARS_NO": {
+    "empty_pct": 0.0,
+    "unique": 12308,
+    "example": "01003"
+   },
+   "SBWY_STNS_NM": {
+    "empty_pct": 0.0,
+    "unique": 37100,
+    "example": "명륜3가.성대입구(00030)"
+   },
+   "GTON_TNOPE": {
+    "empty_pct": 0.0,
+    "unique": 1092,
+    "example": "155.0"
+   },
+   "GTOFF_TNOPE": {
+    "empty_pct": 0.0,
+    "unique": 1026,
+    "example": "233.0"
+   },
+   "REG_YMD": {
+    "empty_pct": 0.0,
+    "unique": 1,
+    "example": "20261204"
+   }
+  }
+ },
+ "CardSubwayStatsNew": {
+  "rows": 617,
+  "fields": {
+   "USE_YMD": {
+    "empty_pct": 0.0,
+    "unique": 1,
+    "example": "20261201"
+   },
+   "SBWY_ROUT_LN_NM": {
+    "empty_pct": 0.0,
+    "unique": 27,
+    "example": "1호선"
+   },
+   "SBWY_STNS_NM": {
+    "empty_pct": 0.0,
+    "unique": 528,
+    "example": "서울역"
+   },
+   "GTON_TNOPE": {
+    "empty_pct": 0.0,
+    "unique": 609,
+    "example": "84406"
+   },
+   "GTOFF_TNOPE": {
+    "empty_pct": 0.0,
+    "unique": 606,
+    "example": "80288"
+   },
+   "REG_YMD": {
+    "empty_pct": 0.0,
+    "unique": 1,
+    "example": "20261204"
+   }
+  }
+ },
+ "LinkWithLoad": {
+  "rows": 5337,
+  "fields": {
+   "axis_cd": {
+    "empty_pct": 0.0,
+    "unique": 532,
+    "example": "1"
+   },
+   "axis_dir": {
+    "empty_pct": 0.0,
+    "unique": 2,
+    "example": "상행"
+   },
+   "link_seq": {
+    "empty_pct": 0.0,
+    "unique": 45,
+    "example": "1"
+   },
+   "link_id": {
+    "empty_pct": 0.0,
+    "unique": 5337,
+    "example": "1080012200"
+   },
+   "_arg": {
+    "empty_pct": 0.0,
+    "unique": 532,
+    "example": "1"
+   }
+  }
+ },
+ "RegionInfo": {
+  "rows": 25,
+  "fields": {
+   "reg_cd": {
+    "empty_pct": 0.0,
+    "unique": 25,
+    "example": "100"
+   },
+   "reg_name": {
+    "empty_pct": 0.0,
+    "unique": 25,
+    "example": "종로구"
+   }
+  }
+ },
+ "RoadDivInfo": {
+  "rows": 4,
+  "fields": {
+   "road_div_cd": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "02"
+   },
+   "road_div_nm": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "도시고속도로"
+   }
+  }
+ },
+ "roadFuncTypeInfo": {
+  "rows": 509,
+  "fields": {
+   "ROAD_CODE": {
+    "empty_pct": 0.0,
+    "unique": 509,
+    "example": "536"
+   },
+   "ROAD_NM": {
+    "empty_pct": 0.0,
+    "unique": 509,
+    "example": "강남순환로"
+   },
+   "FUNC_CODE": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "2"
+   },
+   "FUNC_NM": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "도시고속도로"
+   }
+  }
+ },
+ "RoadInfo": {
+  "rows": 532,
+  "fields": {
+   "road_div_cd": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "02"
+   },
+   "axis_cd": {
+    "empty_pct": 0.0,
+    "unique": 532,
+    "example": "124"
+   },
+   "axis_name": {
+    "empty_pct": 0.0,
+    "unique": 532,
+    "example": "동부간선도로"
+   },
+   "_arg": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "02"
+   }
+  }
+ },
+ "rt_AccInfo": {
+  "rows": 8,
+  "fields": {
+   "acc_id": {
+    "empty_pct": 0.0,
+    "unique": 8,
+    "example": "1071788"
+   },
+   "occr_date": {
+    "empty_pct": 0.0,
+    "unique": 3,
+    "example": "20260407"
+   },
+   "occr_time": {
+    "empty_pct": 0.0,
+    "unique": 7,
+    "example": "1000"
+   },
+   "exp_clr_date": {
+    "empty_pct": 0.0,
+    "unique": 3,
+    "example": "20270301"
+   },
+   "exp_clr_time": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "000000"
+   },
+   "acc_type": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "A04"
+   },
+   "acc_dtype": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "04B01"
+   },
+   "link_id": {
+    "empty_pct": 0.0,
+    "unique": 8,
+    "example": "1220031600"
+   },
+   "grs80tm_x": {
+    "empty_pct": 0.0,
+    "unique": 8,
+    "example": "206076.7132692197"
+   },
+   "grs80tm_y": {
+    "empty_pct": 0.0,
+    "unique": 8,
+    "example": "446245.6950463236"
+   },
+   "acc_info": {
+    "empty_pct": 0.0,
+    "unique": 8,
+    "example": "탄천나들목 및 봉은교 구조개선공사\r-일시 : 26.4.7(화)10:00~"
+   },
+   "acc_road_code": {
+    "empty_pct": 0.0,
+    "unique": 2,
+    "example": "009"
+   }
+  }
+ },
+ "rt_realtimePosition": {
+  "rows": 459,
+  "fields": {
+   "beginRow": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "endRow": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "curPage": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "pageRow": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "totalCount": {
+    "empty_pct": 0.0,
+    "unique": 15,
+    "example": "80"
+   },
+   "rowNum": {
+    "empty_pct": 0.0,
+    "unique": 80,
+    "example": "1"
+   },
+   "selectedCount": {
+    "empty_pct": 0.0,
+    "unique": 15,
+    "example": "80"
+   },
+   "subwayId": {
+    "empty_pct": 0.0,
+    "unique": 18,
+    "example": "1001"
+   },
+   "subwayNm": {
+    "empty_pct": 0.0,
+    "unique": 18,
+    "example": "1호선"
+   },
+   "statnId": {
+    "empty_pct": 0.0,
+    "unique": 354,
+    "example": "1001080163"
+   },
+   "statnNm": {
+    "empty_pct": 0.0,
+    "unique": 304,
+    "example": "서정리"
+   },
+   "trainNo": {
+    "empty_pct": 0.0,
+    "unique": 439,
+    "example": "1940"
+   },
+   "lastRecptnDt": {
+    "empty_pct": 0.0,
+    "unique": 1,
+    "example": "20261206"
+   },
+   "recptnDt": {
+    "empty_pct": 0.0,
+    "unique": 163,
+    "example": "2026-12-06 17:39:09"
+   },
+   "updnLine": {
+    "empty_pct": 0.0,
+    "unique": 2,
+    "example": "0"
+   },
+   "statnTid": {
+    "empty_pct": 0.0,
+    "unique": 80,
+    "example": "1001000124"
+   },
+   "statnTnm": {
+    "empty_pct": 0.0,
+    "unique": 71,
+    "example": "청량리"
+   },
+   "trainSttus": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "1"
+   },
+   "directAt": {
+    "empty_pct": 0.0,
+    "unique": 3,
+    "example": "1"
+   },
+   "lstcarAt": {
+    "empty_pct": 0.0,
+    "unique": 1,
+    "example": "0"
+   }
+  }
+ },
+ "rt_realtimeStationArrival": {
+  "rows": 1045,
+  "fields": {
+   "beginRow": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "endRow": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "curPage": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "pageRow": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "totalCount": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "2933"
+   },
+   "rowNum": {
+    "empty_pct": 0.0,
+    "unique": 999,
+    "example": "1"
+   },
+   "selectedCount": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "999"
+   },
+   "subwayId": {
+    "empty_pct": 0.0,
+    "unique": 19,
+    "example": "1009"
+   },
+   "subwayNm": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "updnLine": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "하행"
+   },
+   "trainLineNm": {
+    "empty_pct": 0.0,
+    "unique": 880,
+    "example": "개화행 - 석촌방면"
+   },
+   "subwayHeading": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "statnFid": {
+    "empty_pct": 0.0,
+    "unique": 663,
+    "example": "1009000935"
+   },
+   "statnTid": {
+    "empty_pct": 0.0,
+    "unique": 661,
+    "example": "1009000933"
+   },
+   "statnId": {
+    "empty_pct": 0.0,
+    "unique": 681,
+    "example": "1009000934"
+   },
+   "statnNm": {
+    "empty_pct": 0.0,
+    "unique": 554,
+    "example": "송파나루"
+   },
+   "trainCo": {
+    "empty_pct": 100.0,
+    "unique": 1,
+    "example": ""
+   },
+   "trnsitCo": {
+    "empty_pct": 0.0,
+    "unique": 6,
+    "example": "0"
+   },
+   "ordkey": {
+    "empty_pct": 0.0,
+    "unique": 387,
+    "example": "01000개화0"
+   },
+   "subwayList": {
+    "empty_pct": 0.0,
+    "unique": 100,
+    "example": "1009"
+   },
+   "statnList": {
+    "empty_pct": 0.0,
+    "unique": 592,
+    "example": "1009000931"
+   },
+   "btrainSttus": {
+    "empty_pct": 0.0,
+    "unique": 3,
+    "example": "일반"
+   },
+   "barvlDt": {
+    "empty_pct": 0.0,
+    "unique": 76,
+    "example": "20"
+   },
+   "btrainNo": {
+    "empty_pct": 0.0,
+    "unique": 271,
+    "example": "9139"
+   },
+   "bstatnId": {
+    "empty_pct": 0.0,
+    "unique": 53,
+    "example": "1009000901"
+   },
+   "bstatnNm": {
+    "empty_pct": 0.0,
+    "unique": 49,
+    "example": "개화"
+   },
+   "recptnDt": {
+    "empty_pct": 0.0,
+    "unique": 136,
+    "example": "2026-12-06 17:42:53"
+   },
+   "arvlMsg2": {
+    "empty_pct": 0.0,
+    "unique": 755,
+    "example": "송파나루 도착"
+   },
+   "arvlMsg3": {
+    "empty_pct": 0.0,
+    "unique": 238,
+    "example": "송파나루"
+   },
+   "arvlCd": {
+    "empty_pct": 0.0,
+    "unique": 7,
+    "example": "1"
+   },
+   "lstcarAt": {
+    "empty_pct": 0.0,
+    "unique": 1,
+    "example": "0"
+   },
+   "_arg": {
+    "empty_pct": 0.0,
+    "unique": 4,
+    "example": "ALL"
+   }
+  }
+ },
+ "rt_TrafficInfo": {
+  "rows": 197,
+  "fields": {
+   "link_id": {
+    "empty_pct": 0.0,
+    "unique": 197,
+    "example": "1080012200"
+   },
+   "prcs_spd": {
+    "empty_pct": 0.0,
+    "unique": 129,
+    "example": "33.1"
+   },
+   "prcs_trv_time": {
+    "empty_pct": 0.0,
+    "unique": 116,
+    "example": "128"
+   }
+  }
+ },
+ "SearchFirstAndLastTrainbyLineServiceNew": {
+  "rows": 2677,
+  "fields": {
+   "SBWY_ROUT_LN": {
+    "empty_pct": 0.0,
+    "unique": 9,
+    "example": "01호선"
+   },
+   "UPLN_DNLN": {
+    "empty_pct": 0.0,
+    "unique": 2,
+    "example": "1"
+   },
+   "DOW": {
+    "empty_pct": 0.0,
+    "unique": 3,
+    "example": "1"
+   },
+   "SUBW_CD": {
+    "empty_pct": 0.0,
+    "unique": 458,
+    "example": "1913"
+   },
+   "OTSD_CD": {
+    "empty_pct": 0.0,
+    "unique": 458,
+    "example": "103"
+   },
+   "STTN": {
+    "empty_pct": 0.0,
+    "unique": 405,
+    "example": "동두천중앙"
+   },
+   "FSTT_HRM": {
+    "empty_pct": 0.0,
+    "unique": 253,
+    "example": "054600"
+   },
+   "FSTT_DPTRE_STTN_CD": {
+    "empty_pct": 0.0,
+    "unique": 92,
+    "example": "1019"
+   },
+   "FSTT_ARVL_STTN_CD": {
+    "empty_pct": 0.0,
+    "unique": 37,
+    "example": "1919"
+   },
+   "FSTT_DPTRE_STTN": {
+    "empty_pct": 0.0,
+    "unique": 90,
+    "example": "광운대"
+   },
+   "FSTT_ARVL_STTN": {
+    "empty_pct": 0.0,
+    "unique": 37,
+    "example": "연천"
+   },
+   "LSTTM_HRM": {
+    "empty_pct": 0.0,
+    "unique": 456,
+    "example": "242800"
+   },
+   "LSTTM_DPTRE_STTN_CD": {
+    "empty_pct": 0.0,
+    "unique": 36,
+    "example": "1812"
+   },
+   "LSTTM_ARVL_CD": {
+    "empty_pct": 0.0,
+    "unique": 89,
+    "example": "1916"
+   },
+   "LSTTM_DPTRE_STTN": {
+    "empty_pct": 0.0,
+    "unique": 36,
+    "example": "인천"
+   },
+   "LSTTM_ARVL_STTN": {
+    "empty_pct": 0.0,
+    "unique": 87,
+    "example": "소요산"
+   },
+   "_arg": {
+    "empty_pct": 0.0,
+    "unique": 54,
+    "example": "01호선/1/1"
+   }
+  }
+ },
+ "SearchInfoBySubwayNameService": {
+  "rows": 799,
+  "fields": {
+   "STATION_CD": {
+    "empty_pct": 0.0,
+    "unique": 799,
+    "example": "1846"
+   },
+   "STATION_NM": {
+    "empty_pct": 0.0,
+    "unique": 655,
+    "example": "수원"
+   },
+   "LINE_NUM": {
+    "empty_pct": 0.0,
+    "unique": 24,
+    "example": "수인분당선"
+   },
+   "FR_CODE": {
+    "empty_pct": 0.0,
+    "unique": 799,
+    "example": "K245"
+   }
+  }
+ },
+ "SearchSTNBySubwayLineInfo": {
+  "rows": 799,
+  "fields": {
+   "STATION_CD": {
+    "empty_pct": 0.0,
+    "unique": 799,
+    "example": "1707"
+   },
+   "STATION_NM": {
+    "empty_pct": 0.0,
+    "unique": 655,
+    "example": "명학"
+   },
+   "STATION_NM_ENG": {
+    "empty_pct": 0.0,
+    "unique": 660,
+    "example": "Myeonghak"
+   },
+   "LINE_NUM": {
+    "empty_pct": 0.0,
+    "unique": 24,
+    "example": "01호선"
+   },
+   "FR_CODE": {
+    "empty_pct": 0.0,
+    "unique": 799,
+    "example": "P148"
+   },
+   "STATION_NM_CHN": {
+    "empty_pct": 0.0,
+    "unique": 682,
+    "example": "鸣鹤"
+   },
+   "STATION_NM_JPN": {
+    "empty_pct": 0.0,
+    "unique": 670,
+    "example": "ミョンハク"
+   }
+  }
+ },
+ "SpotInfo": {
+  "rows": 139,
+  "fields": {
+   "spot_num": {
+    "empty_pct": 0.0,
+    "unique": 139,
+    "example": "A-01"
+   },
+   "spot_nm": {
+    "empty_pct": 0.0,
+    "unique": 139,
+    "example": "성산로(금화터널)"
+   },
+   "grs80tm_x": {
+    "empty_pct": 0.0,
+    "unique": 139,
+    "example": "195489"
+   },
+   "grs80tm_y": {
+    "empty_pct": 0.0,
+    "unique": 139,
+    "example": "452136"
+   }
+  }
+ },
+ "StationAdresTelno": {
+  "rows": 289,
+  "fields": {
+   "SBWY_ROUT_LN": {
+    "empty_pct": 0.0,
+    "unique": 9,
+    "example": "1호선"
+   },
+   "SBWY_STNS_NM": {
+    "empty_pct": 0.0,
+    "unique": 253,
+    "example": "서울"
+   },
+   "OLD_ADDR": {
+    "empty_pct": 0.0,
+    "unique": 289,
+    "example": "서울특별시 중구 남대문로5가 73-6 서울역(1호선)"
+   },
+   "ROAD_NM_ADDR": {
+    "empty_pct": 0.0,
+    "unique": 275,
+    "example": "서울특별시 중구 세종대로 지하2(남대문로 5가)"
+   },
+   "TELNO": {
+    "empty_pct": 0.0,
+    "unique": 281,
+    "example": "02-6110-1331"
+   }
+  }
+ },
+ "subwayStationMaster": {
+  "rows": 784,
+  "fields": {
+   "BLDN_ID": {
+    "empty_pct": 0.0,
+    "unique": 784,
+    "example": "0150"
+   },
+   "BLDN_NM": {
+    "empty_pct": 0.0,
+    "unique": 655,
+    "example": "서울역"
+   },
+   "ROUTE": {
+    "empty_pct": 0.0,
+    "unique": 39,
+    "example": "1호선"
+   },
+   "LAT": {
+    "empty_pct": 0.0,
+    "unique": 779,
+    "example": "37.556228"
+   },
+   "LOT": {
+    "empty_pct": 0.0,
+    "unique": 781,
+    "example": "126.972135"
+   }
+  }
+ },
+ "TbSeoulmetroStOrigin": {
+  "rows": 274,
+  "fields": {
+   "SUBW_ID": {
+    "empty_pct": 0.0,
+    "unique": 274,
+    "example": "2518"
+   },
+   "STTN": {
+    "empty_pct": 0.0,
+    "unique": 237,
+    "example": "화곡"
+   },
+   "SBWY_ROUT_LN": {
+    "empty_pct": 0.0,
+    "unique": 9,
+    "example": "05호선"
+   },
+   "STTN_ORGN": {
+    "empty_pct": 0.0,
+    "unique": 240,
+    "example": "예로부터 땅이 기름져 벼가 잘되는 마을이라 하여 붙여진 이름으로 누렇게 "
+   }
+  }
+ },
+ "tbTraficElvtr": {
+  "rows": 552,
+  "fields": {
+   "NODE_TYPE": {
+    "empty_pct": 0.0,
+    "unique": 1,
+    "example": "NODE"
+   },
+   "NODE_WKT": {
+    "empty_pct": 0.0,
+    "unique": 552,
+    "example": "POINT(127.01744971746365 37.573297049818"
+   },
+   "NODE_ID": {
+    "empty_pct": 0.0,
+    "unique": 552,
+    "example": "212659.0"
+   },
+   "NODE_TYPE_CD": {
+    "empty_pct": 0.0,
+    "unique": 3,
+    "example": "0"
+   },
+   "SGG_CD": {
+    "empty_pct": 0.0,
+    "unique": 25,
+    "example": "1111000000"
+   },
+   "SGG_NM": {
+    "empty_pct": 0.0,
+    "unique": 25,
+    "example": "종로구"
+   },
+   "EMD_CD": {
+    "empty_pct": 0.0,
+    "unique": 203,
+    "example": "1111017500"
+   },
+   "EMD_NM": {
+    "empty_pct": 0.0,
+    "unique": 203,
+    "example": "숭인동"
+   },
+   "SBWY_STN_CD": {
+    "empty_pct": 0.0,
+    "unique": 271,
+    "example": "268"
+   },
+   "SBWY_STN_NM": {
+    "empty_pct": 0.0,
+    "unique": 271,
+    "example": "동묘앞"
+   }
+  }
+ },
+ "tbTraficEntrcLft": {
+  "rows": 83,
+  "fields": {
+   "NODE_TYPE": {
+    "empty_pct": 0.0,
+    "unique": 1,
+    "example": "NODE"
+   },
+   "NODE_WKT": {
+    "empty_pct": 0.0,
+    "unique": 83,
+    "example": "POINT(126.98885283301232 37.572450820681"
+   },
+   "NODE_ID": {
+    "empty_pct": 0.0,
+    "unique": 83,
+    "example": "211639.0"
+   },
+   "NODE_TYPE_CD": {
+    "empty_pct": 0.0,
+    "unique": 2,
+    "example": "1"
+   },
+   "SGG_CD": {
+    "empty_pct": 0.0,
+    "unique": 15,
+    "example": "1111000000"
+   },
+   "SGG_NM": {
+    "empty_pct": 0.0,
+    "unique": 15,
+    "example": "종로구"
+   },
+   "EMD_CD": {
+    "empty_pct": 0.0,
+    "unique": 46,
+    "example": "1111013700"
+   },
+   "EMD_NM": {
+    "empty_pct": 0.0,
+    "unique": 46,
+    "example": "낙원동"
+   },
+   "SBWY_STN_CD": {
+    "empty_pct": 0.0,
+    "unique": 44,
+    "example": "265"
+   },
+   "SBWY_STN_NM": {
+    "empty_pct": 0.0,
+    "unique": 44,
+    "example": "종로3가"
+   }
+  }
+ },
+ "tbTraficUndpass": {
+  "rows": 6563,
+  "fields": {
+   "NODE_TYPE": {
+    "empty_pct": 0.0,
+    "unique": 2,
+    "example": "LINK"
+   },
+   "NODE_WKT": {
+    "empty_pct": 46.8,
+    "unique": 3492,
+    "example": "POINT(127.01748045507496 37.573626710362"
+   },
+   "NODE_ID": {
+    "empty_pct": 0.0,
+    "unique": 3492,
+    "example": "0.0"
+   },
+   "NODE_TYPE_CD": {
+    "empty_pct": 46.8,
+    "unique": 4,
+    "example": "1"
+   },
+   "LNKG_WKT": {
+    "empty_pct": 53.2,
+    "unique": 3073,
+    "example": "LINESTRING(126.99965918179605 37.5710062"
+   },
+   "LNKG_ID": {
+    "empty_pct": 0.0,
+    "unique": 3073,
+    "example": "23415.0"
+   },
+   "LNKG_TYPE_CD": {
+    "empty_pct": 53.2,
+    "unique": 4,
+    "example": "1000"
+   },
+   "BGNG_LNKG_ID": {
+    "empty_pct": 0.0,
+    "unique": 1907,
+    "example": "211792.0"
+   },
+   "END_LNKG_ID": {
+    "empty_pct": 0.0,
+    "unique": 2736,
+    "example": "211901.0"
+   },
+   "LNKG_LEN": {
+    "empty_pct": 0.0,
+    "unique": 2969,
+    "example": "16.422"
+   },
+   "SGG_CD": {
+    "empty_pct": 0.0,
+    "unique": 25,
+    "example": "1111000000"
+   },
+   "SGG_NM": {
+    "empty_pct": 0.0,
+    "unique": 25,
+    "example": "종로구"
+   },
+   "EMD_CD": {
+    "empty_pct": 0.0,
+    "unique": 274,
+    "example": "1111016100"
+   },
+   "EMD_NM": {
+    "empty_pct": 0.0,
+    "unique": 273,
+    "example": "종로4가"
+   },
+   "SBWY_STN_CD": {
+    "empty_pct": 0.0,
+    "unique": 299,
+    "example": "266"
+   },
+   "SBWY_STN_NM": {
+    "empty_pct": 0.0,
+    "unique": 299,
+    "example": "종로5가"
+   },
+   "LIFT": {
+    "empty_pct": 0.0,
+    "unique": 2,
+    "example": "0"
+   },
+   "ELVT": {
+    "empty_pct": 0.0,
+    "unique": 2,
+    "example": "0"
+   }
+  }
+ },
+ "trafficMlrdLinkInfo": {
+  "rows": 11535,
+  "fields": {
+   "SRVC_LINK_ID": {
+    "empty_pct": 0.0,
+    "unique": 5073,
+    "example": "1000000100"
+   },
+   "STD_LINK_NUM": {
+    "empty_pct": 0.2,
+    "unique": 14,
+    "example": "1"
+   },
+   "STD_LINK_ID": {
+    "empty_pct": 0.0,
+    "unique": 11535,
+    "example": "1000022501"
+   }
+  }
+ },
+ "trafficSvcLinkInfo": {
+  "rows": 45274,
+  "fields": {
+   "LINK_ID": {
+    "empty_pct": 24.1,
+    "unique": 5094,
+    "example": "1000000100"
+   },
+   "VER_SEQ": {
+    "empty_pct": 24.1,
+    "unique": 208,
+    "example": "1"
+   },
+   "GRS80TM_X": {
+    "empty_pct": 24.1,
+    "unique": 18103,
+    "example": "197521 "
+   },
+   "GRS80TM_Y": {
+    "empty_pct": 24.1,
+    "unique": 16153,
+    "example": "452291 "
+   }
+  }
+ }
+}

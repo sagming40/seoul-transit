@@ -1,0 +1,341 @@
+{
+ "역 마스터 BLDN_ID → STATION_CD": {
+  "unique": 784,
+  "matched": 768,
+  "pct": 98.0,
+  "miss_examples": [
+   "1001",
+   "1949",
+   "2753",
+   "2754",
+   "2755"
+  ]
+ },
+ "첫차·막차 SUBW_CD → STATION_CD": {
+  "unique": 458,
+  "matched": 458,
+  "pct": 100.0,
+  "miss_examples": []
+ },
+ "첫차·막차 OTSD_CD → FR_CODE": {
+  "unique": 458,
+  "matched": 458,
+  "pct": 100.0,
+  "miss_examples": []
+ },
+ "역명유래 SUBW_ID → STATION_CD": {
+  "unique": 274,
+  "matched": 274,
+  "pct": 100.0,
+  "miss_examples": []
+ },
+ "역명검색 STATION_CD → STATION_CD": {
+  "unique": 799,
+  "matched": 799,
+  "pct": 100.0,
+  "miss_examples": []
+ },
+ "실시간 statnId 끝3자리 == 같은 이름 역의 외부코드 숫자": {
+  "unique": 686,
+  "matched": 603
+ },
+ "실시간 statnNm → 역명(정규화)": {
+  "unique": 556,
+  "matched": 551,
+  "pct": 99.1,
+  "miss_examples": [
+   "4.19민주묘지",
+   "뚝섬유원지",
+   "세종왕릉",
+   "응암순환",
+   "지제"
+  ]
+ },
+ "tbTraficElvtr SBWY_STN_CD → STATION_CD": {
+  "unique": 271,
+  "matched": 58,
+  "pct": 21.4,
+  "miss_examples": [
+   "0001",
+   "0002",
+   "0003",
+   "0004",
+   "0005"
+  ]
+ },
+ "tbTraficElvtr SBWY_STN_CD → FR_CODE": {
+  "unique": 271,
+  "matched": 95,
+  "pct": 35.1,
+  "miss_examples": [
+   "1",
+   "10",
+   "11",
+   "12",
+   "13"
+  ]
+ },
+ "tbTraficElvtr SBWY_STN_NM → 역명(정규화)": {
+  "unique": 271,
+  "matched": 269,
+  "pct": 99.3,
+  "miss_examples": [
+   "4.19민주묘지",
+   "뚝섬유원지"
+  ]
+ },
+ "tbTraficEntrcLft SBWY_STN_CD → STATION_CD": {
+  "unique": 44,
+  "matched": 7,
+  "pct": 15.9,
+  "miss_examples": [
+   "0005",
+   "0006",
+   "0017",
+   "0019",
+   "0023"
+  ]
+ },
+ "tbTraficEntrcLft SBWY_STN_CD → FR_CODE": {
+  "unique": 44,
+  "matched": 15,
+  "pct": 34.1,
+  "miss_examples": [
+   "10",
+   "169",
+   "17",
+   "178",
+   "185"
+  ]
+ },
+ "tbTraficEntrcLft SBWY_STN_NM → 역명(정규화)": {
+  "unique": 44,
+  "matched": 44,
+  "pct": 100.0,
+  "miss_examples": []
+ },
+ "tbTraficUndpass SBWY_STN_CD → STATION_CD": {
+  "unique": 299,
+  "matched": 65,
+  "pct": 21.7,
+  "miss_examples": [
+   "0001",
+   "0002",
+   "0003",
+   "0004",
+   "0005"
+  ]
+ },
+ "tbTraficUndpass SBWY_STN_CD → FR_CODE": {
+  "unique": 299,
+  "matched": 105,
+  "pct": 35.1,
+  "miss_examples": [
+   "1",
+   "10",
+   "11",
+   "12",
+   "13"
+  ]
+ },
+ "tbTraficUndpass SBWY_STN_NM → 역명(정규화)": {
+  "unique": 299,
+  "matched": 296,
+  "pct": 99.0,
+  "miss_examples": [
+   "4.19민주묘지",
+   "당고개",
+   "뚝섬유원지"
+  ]
+ },
+ "승하차 통계 역명 → 역명(정규화)": {
+  "unique": 528,
+  "matched": 527,
+  "pct": 99.8,
+  "miss_examples": [
+   "4.19민주묘지"
+  ]
+ },
+ "역주소 역명 → 역명(정규화)": {
+  "unique": 251,
+  "matched": 251,
+  "pct": 100.0,
+  "miss_examples": []
+ },
+ "역 마스터 역명 → 역명(정규화)": {
+  "unique": 653,
+  "matched": 646,
+  "pct": 98.9,
+  "miss_examples": [
+   "4.19민주묘지",
+   "뚝섬유원지",
+   "서구청",
+   "운동장.송담대",
+   "원곡"
+  ]
+ },
+ "노선경유 NODE_ID → 정류장위치 STOPS_NO": {
+  "unique": 12910,
+  "matched": 11025,
+  "pct": 85.4,
+  "miss_examples": [
+   "100000419",
+   "100000420",
+   "101000329",
+   "102000299",
+   "102000300"
+  ]
+ },
+ "노선경유 NODE_ID → 정류장위치 NODE_ID": {
+  "unique": 12910,
+  "matched": 0,
+  "pct": 0.0,
+  "miss_examples": [
+   "100000001",
+   "100000002",
+   "100000003",
+   "100000004",
+   "100000005"
+  ]
+ },
+ "노선경유 ARS_ID → 정류장위치 NODE_ID": {
+  "unique": 12861,
+  "matched": 11026,
+  "pct": 85.7,
+  "miss_examples": [
+   "01280",
+   "01604",
+   "02099",
+   "03538",
+   "03554"
+  ]
+ },
+ "노선경유 ROUTE_ID → 노선목록 RTE_ID": {
+  "unique": 720,
+  "matched": 715,
+  "pct": 99.3,
+  "miss_examples": [
+   "100000020",
+   "101000006",
+   "103000003",
+   "103000005",
+   "113000006"
+  ]
+ },
+ "승하차 STOPS_ID → 노선경유 NODE_ID": {
+  "unique": 12470,
+  "matched": 12383,
+  "pct": 99.3,
+  "miss_examples": [
+   "101000340",
+   "101000341",
+   "103000504",
+   "103000520",
+   "118000627"
+  ]
+ },
+ "승하차 STOPS_ARS_NO → 노선경유 ARS_ID": {
+  "unique": 12308,
+  "matched": 12285,
+  "pct": 99.8,
+  "miss_examples": [
+   "00000",
+   "04835",
+   "07060",
+   "07822",
+   "07832"
+  ]
+ },
+ "승하차 RTE_ID → 노선목록 RTE_ID": {
+  "unique": 684,
+  "matched": 0,
+  "pct": 0.0,
+  "miss_examples": [
+   "11110001",
+   "11110002",
+   "11110003",
+   "11110005",
+   "11110006"
+  ]
+ },
+ "승하차 RTE_NO → 노선목록 RTE_NM": {
+  "unique": 669,
+  "matched": 649,
+  "pct": 97.0,
+  "miss_examples": [
+   "110A",
+   "110B",
+   "2115A",
+   "2115B",
+   "5522A"
+  ]
+ },
+ "도로별링크 link_id → 보간점 LINK_ID": {
+  "unique": 5337,
+  "matched": 5093,
+  "pct": 95.4,
+  "miss_examples": [
+   "1000008200",
+   "1005001200",
+   "1010000700",
+   "1010008600",
+   "1020022600"
+  ]
+ },
+ "보간점 LINK_ID → 도로별링크 link_id": {
+  "unique": 5093,
+  "matched": 5093,
+  "pct": 100.0,
+  "miss_examples": []
+ },
+ "표준링크매핑 SRVC_LINK_ID → 보간점 LINK_ID": {
+  "unique": 5073,
+  "matched": 5073,
+  "pct": 100.0,
+  "miss_examples": []
+ },
+ "실시간소통(200개) link_id → 보간점": {
+  "unique": 197,
+  "matched": 197,
+  "pct": 100.0,
+  "miss_examples": []
+ },
+ "실시간돌발 link_id → 보간점": {
+  "unique": 8,
+  "matched": 8,
+  "pct": 100.0,
+  "miss_examples": []
+ },
+ "역 300m 정류장": {
+  "stations": 784,
+  "zero": 383,
+  "median": 3,
+  "top": [
+   [
+    20,
+    "신촌",
+    "2호선"
+   ],
+   [
+    20,
+    "하계",
+    "7호선"
+   ],
+   [
+    21,
+    "상도",
+    "7호선"
+   ],
+   [
+    23,
+    "서대문",
+    "5호선"
+   ],
+   [
+    23,
+    "정릉",
+    "우이신설선"
+   ]
+  ]
+ }
+}

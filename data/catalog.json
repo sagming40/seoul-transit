@@ -1,0 +1,1712 @@
+[
+ {
+  "oa": "OA-15262",
+  "title": "서울시 버스노선 기본정보 항목정보",
+  "group": "버스운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "busRoute",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "RTE_NM",
+    "desc": "노선명"
+   },
+   {
+    "name": "RTE_ID",
+    "desc": "노선 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15067",
+  "title": "서울시 버스정류소 위치정보",
+  "group": "버스운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "busStopLocationXyInfo",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "STOPS_NM",
+    "type": "STRING(선택)",
+    "desc": "정류소명"
+   }
+  ],
+  "fields": [
+   {
+    "name": "STOPS_NO",
+    "desc": "정류소번호"
+   },
+   {
+    "name": "STOPS_NM",
+    "desc": "정류소명"
+   },
+   {
+    "name": "XCRD",
+    "desc": "X좌표"
+   },
+   {
+    "name": "YCRD",
+    "desc": "Y좌표"
+   },
+   {
+    "name": "NODE_ID",
+    "desc": "노드 ID"
+   },
+   {
+    "name": "STOPS_TYPE",
+    "desc": "정류소 타입 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15066",
+  "title": "서울시 버스운행노선 정보",
+  "group": "버스운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "spec_error": "HTTP Error 404: 404"
+ },
+ {
+  "oa": "OA-1091",
+  "title": "서울시 버스도착 정보 조회",
+  "group": "버스운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "spec_error": "HTTP Error 404: 404"
+ },
+ {
+  "oa": "OA-1093",
+  "title": "서울시 버스위치 정보 조회",
+  "group": "버스운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "spec_error": "HTTP Error 404: 404"
+ },
+ {
+  "oa": "OA-1094",
+  "title": "서울시 버스 정류소 정보 조회",
+  "group": "버스운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "spec_error": "HTTP Error 404: 404"
+ },
+ {
+  "oa": "OA-1092",
+  "title": "서울시 대중교통 환승경로 조회",
+  "group": "버스운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "spec_error": "HTTP Error 404: 404"
+ },
+ {
+  "oa": "OA-1095",
+  "title": "서울시 버스 노선 정보 조회",
+  "group": "버스운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "busRteInfo",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "ROUTE_ID",
+    "desc": "ROUTE_ID"
+   },
+   {
+    "name": "RTE_NM",
+    "desc": "노선명"
+   },
+   {
+    "name": "SN",
+    "desc": "순번"
+   },
+   {
+    "name": "NODE_ID",
+    "desc": "NODE_ID"
+   },
+   {
+    "name": "ARS_ID",
+    "desc": "ARS_ID"
+   },
+   {
+    "name": "STATION_NM",
+    "desc": "정류소명"
+   },
+   {
+    "name": "XCRD",
+    "desc": "X좌표"
+   },
+   {
+    "name": "YCRD",
+    "desc": "Y좌표 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13291",
+  "title": "서울시 실시간 도로 소통 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "TrafficInfo",
+  "sample_tail": "1220003800",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "LINK_ID",
+    "type": "STRING(필수)",
+    "desc": "링크 아이디"
+   }
+  ],
+  "fields": [
+   {
+    "name": "LINK_ID",
+    "desc": "링크 아이디"
+   },
+   {
+    "name": "PRCS_SPD",
+    "desc": "속도"
+   },
+   {
+    "name": "PRCS_TRV_TIME",
+    "desc": "여행 시간 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15064",
+  "title": "서울시 교통량 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "spec_error": "HTTP Error 404: 404"
+ },
+ {
+  "oa": "OA-15065",
+  "title": "서울시 월별 교통량 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "spec_error": "HTTP Error 404: 404"
+ },
+ {
+  "oa": "OA-15059",
+  "title": "서울시 소통 돌발 도로 분류 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "roadFuncTypeInfo",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "ROAD_CODE",
+    "type": "STRING(선택)",
+    "desc": "도로축코드 ROAD_NM STRING(선택) 도로명"
+   },
+   {
+    "name": "FUNC_CODE",
+    "type": "STRING(선택)",
+    "desc": "도로기능별구분코드 FUNC_NM STRING(선택) 도로기능별구분명"
+   }
+  ],
+  "fields": [
+   {
+    "name": "ROAD_CODE",
+    "desc": "도로축코드"
+   },
+   {
+    "name": "ROAD_NM",
+    "desc": "도로명"
+   },
+   {
+    "name": "FUNC_CODE",
+    "desc": "도로기능별구분코드"
+   },
+   {
+    "name": "FUNC_NM",
+    "desc": "도로기능별구분명 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15060",
+  "title": "서울시 교통소통 서비스링크 보간점 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "trafficSvcLinkInfo",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "LINK_ID",
+    "type": "STRING(선택)",
+    "desc": "링크아이디"
+   }
+  ],
+  "fields": [
+   {
+    "name": "LINK_ID",
+    "desc": "링크아이디"
+   },
+   {
+    "name": "VER_SEQ",
+    "desc": "순번"
+   },
+   {
+    "name": "GRS80TM_X",
+    "desc": "X좌표"
+   },
+   {
+    "name": "GRS80TM_Y",
+    "desc": "Y좌표 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15061",
+  "title": "서울시 교통소통 표준링크 매핑정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "trafficMlrdLinkInfo",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "SRVC_LINK_ID",
+    "type": "STRING(선택)",
+    "desc": "서비스링크아이디 서비스링크아이디 STD_LINK_ID STRING(선택)"
+   }
+  ],
+  "fields": [
+   {
+    "name": "SRVC_LINK_ID",
+    "desc": "서비스링크아이디"
+   },
+   {
+    "name": "STD_LINK_NUM",
+    "desc": "표준링크순서"
+   },
+   {
+    "name": "STD_LINK_ID",
+    "desc": "표준링크아이디 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13306",
+  "title": "서울시 소통 돌발 교통 권역 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "RegionInfo",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "REG_CD",
+    "desc": "권역코드"
+   },
+   {
+    "name": "REG_NAME",
+    "desc": "권역명 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13311",
+  "title": "서울시 소통 돌발 링크 Vertex 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "LinkVerInfo",
+  "sample_tail": "1220003800",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "LINK_ID",
+    "type": "STRING(필수)",
+    "desc": "링크 아이디"
+   }
+  ],
+  "fields": [
+   {
+    "name": "LINK_ID",
+    "desc": "링크 아이디"
+   },
+   {
+    "name": "VER_SEQ",
+    "desc": "Vertex 순서"
+   },
+   {
+    "name": "GRS80TM_X",
+    "desc": "TM X 좌표"
+   },
+   {
+    "name": "GRS80TM_Y",
+    "desc": "TM Y 좌표 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13308",
+  "title": "서울시 소통 돌발 도로 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "RoadInfo",
+  "sample_tail": "02/",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "ROAD_DIV_CD",
+    "type": "STRING(필수)",
+    "desc": "도로 분류 코드"
+   }
+  ],
+  "fields": [
+   {
+    "name": "ROAD_DIV_CD",
+    "desc": "도로 분류 코드"
+   },
+   {
+    "name": "AXIS_CD",
+    "desc": "도로 축 코드"
+   },
+   {
+    "name": "AXIS_NAME",
+    "desc": "도로 축 명 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13314",
+  "title": "서울시 교통량 지점 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "SpotInfo",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "SPOT_NUM",
+    "desc": "지점 번호"
+   },
+   {
+    "name": "SPOT_NM",
+    "desc": "지점명칭"
+   },
+   {
+    "name": "GRS80TM_X",
+    "desc": "TM X 좌표"
+   },
+   {
+    "name": "GRS80TM_Y",
+    "desc": "TM Y 좌표 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13312",
+  "title": "서울시 돌발 유형 코드 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "AccMainCode",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "ACC_TYPE",
+    "desc": "돌발 유형 코드"
+   },
+   {
+    "name": "ACC_TYPE_NM",
+    "desc": "돌발 유형 코드 명 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13309",
+  "title": "서울시 소통 돌발 도로별 링크 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "LinkWithLoad",
+  "sample_tail": "204/",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "AXIS_CD",
+    "type": "STRING(필수)",
+    "desc": "도로 축 코드"
+   }
+  ],
+  "fields": [
+   {
+    "name": "AXIS_CD",
+    "desc": "도로 축 코드"
+   },
+   {
+    "name": "AXIS_DIR",
+    "desc": "도로 방향"
+   },
+   {
+    "name": "LINK_SEQ",
+    "desc": "링크 순번"
+   },
+   {
+    "name": "LINK_ID",
+    "desc": "링크 아이디 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13307",
+  "title": "서울시 소통 돌발 도로 분류 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "RoadDivInfo",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "ROAD_DIV_CD",
+    "desc": "도로 분류 코드"
+   },
+   {
+    "name": "ROAD_DIV_NM",
+    "desc": "도로 분류 명 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13316",
+  "title": "서울시 교통량 이력 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "VolInfo",
+  "sample_tail": "A-01/20160301/12/",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "SPOT_NUM",
+    "type": "STRING(필수)",
+    "desc": "지점번호 YMD STRING(필수) 년월일"
+   },
+   {
+    "name": "HH",
+    "type": "STRING(필수)",
+    "desc": "시간 HH"
+   }
+  ],
+  "fields": [
+   {
+    "name": "SPOT_NUM",
+    "desc": "지점번호"
+   },
+   {
+    "name": "YMD",
+    "desc": "년월일"
+   },
+   {
+    "name": "HH",
+    "desc": "시간"
+   },
+   {
+    "name": "IO_TYPE",
+    "desc": "유입유출 구분"
+   },
+   {
+    "name": "LANE_NUM",
+    "desc": "차로번호"
+   },
+   {
+    "name": "VOL",
+    "desc": "교통량 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13310",
+  "title": "서울시 소통 돌발 링크 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "LinkInfo",
+  "sample_tail": "1220003800/",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "LINK_ID",
+    "type": "STRING(필수)",
+    "desc": "링크 아이디"
+   }
+  ],
+  "fields": [
+   {
+    "name": "LINK_ID",
+    "desc": "링크 아이디"
+   },
+   {
+    "name": "ROAD_NAME",
+    "desc": "도로 명"
+   },
+   {
+    "name": "ST_NODE_NM",
+    "desc": "시작 노드 명"
+   },
+   {
+    "name": "ED_NODE_NM",
+    "desc": "종료 노드 명"
+   },
+   {
+    "name": "MAP_DIST",
+    "desc": "지도거리"
+   },
+   {
+    "name": "REG_CD",
+    "desc": "권역코드 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13315",
+  "title": "서울시 실시간 돌발 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "AccInfo",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "ACC_ID",
+    "desc": "돌발 아이디"
+   },
+   {
+    "name": "OCCR_DATE",
+    "desc": "발생 일자"
+   },
+   {
+    "name": "OCCR_TIME",
+    "desc": "발생 시각"
+   },
+   {
+    "name": "EXP_CLR_DATE",
+    "desc": "종료 예정 일자"
+   },
+   {
+    "name": "EXP_CLR_TIME",
+    "desc": "종료 예정 시각"
+   },
+   {
+    "name": "ACC_TYPE",
+    "desc": "돌발 유형 코드"
+   },
+   {
+    "name": "ACC_DTYPE",
+    "desc": "돌발 세부 유형 코드"
+   },
+   {
+    "name": "LINK_ID",
+    "desc": "링크 아이디"
+   },
+   {
+    "name": "GRS80TM_X",
+    "desc": "TM X 좌표"
+   },
+   {
+    "name": "GRS80TM_Y",
+    "desc": "TM Y 좌표"
+   },
+   {
+    "name": "ACC_INFO",
+    "desc": "돌발 내용 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-13313",
+  "title": "서울시 돌발 세부유형 코드 정보",
+  "group": "실시간도로소통정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "AccSubCode",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "ACC_DTYPE",
+    "desc": "돌발 세부 유형 코드"
+   },
+   {
+    "name": "ACC_DTYPE_NM",
+    "desc": "돌발 세부 유형 코드 명 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-12764",
+  "title": "서울시 지하철 실시간 도착정보",
+  "group": "지하철 운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "host": "swopenAPI.seoul.go.kr",
+  "service": "realtimeStationArrival",
+  "sample_tail": "서울",
+  "params": [
+   {
+    "name": "statnNm",
+    "type": "STRING(필수)",
+    "desc": "지하철역명 지하철역명"
+   }
+  ],
+  "fields": [
+   {
+    "name": "subwayId",
+    "desc": "지하철호선ID (1001:1호선, 1002:2호선, 1003:3호선, 1004:4호선, 1005:5호선 10"
+   },
+   {
+    "name": "updnLine",
+    "desc": "상하행선구분 (상행/내선, 하행/외선)"
+   },
+   {
+    "name": "trainLineNm",
+    "desc": "도착지방면 (성수행(목적지역) - 구로디지털단지방면(다음역))"
+   },
+   {
+    "name": "statnFid",
+    "desc": "이전지하철역ID"
+   },
+   {
+    "name": "statnTid",
+    "desc": "다음지하철역ID"
+   },
+   {
+    "name": "statnId",
+    "desc": "지하철역ID"
+   },
+   {
+    "name": "statnNm",
+    "desc": "지하철역명"
+   },
+   {
+    "name": "trnsitCo",
+    "desc": "환승노선수"
+   },
+   {
+    "name": "ordkey",
+    "desc": "도착예정열차순번 (상하행코드(1자리), 순번(첫번째, 두번째 열차 , 1자리), 첫번째 도착예정 정류장 - "
+   },
+   {
+    "name": "subwayList",
+    "desc": "연계호선ID (1002, 1007 등 연계대상 호선ID)"
+   },
+   {
+    "name": "statnList",
+    "desc": "연계지하철역ID (1002000233, 1007000000)"
+   },
+   {
+    "name": "btrainSttus",
+    "desc": "열차종류 (급행,ITX,일반,특급)"
+   },
+   {
+    "name": "barvlDt",
+    "desc": "열차도착예정시간 (단위:초)"
+   },
+   {
+    "name": "btrainNo",
+    "desc": "열차번호 (현재운행하고 있는 호선별 열차번호)"
+   },
+   {
+    "name": "bstatnId",
+    "desc": "종착지하철역ID"
+   },
+   {
+    "name": "bstatnNm",
+    "desc": "종착지하철역명"
+   },
+   {
+    "name": "recptnDt",
+    "desc": "열차도착정보를 생성한 시각"
+   },
+   {
+    "name": "arvlMsg2",
+    "desc": "첫번째도착메세지 (도착, 출발 , 진입 등)"
+   },
+   {
+    "name": "arvlMsg3",
+    "desc": "두번째도착메세지 (종합운동장 도착, 12분 후 (광명사거리) 등)"
+   },
+   {
+    "name": "arvlCd",
+    "desc": "도착코드 (0:진입, 1:도착, 2:출발, 3:전역출발, 4:전역진입, 5:전역도착, 99:운행중)"
+   },
+   {
+    "name": "lstcarAt",
+    "desc": "막차여부 (1:막차, 0:아님) 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15799",
+  "title": "서울시 지하철 실시간 도착정보(일괄)",
+  "group": "지하철 운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "host": "swopenAPI.seoul.go.kr",
+  "params": [],
+  "fields": [
+   {
+    "name": "subwayId",
+    "desc": "지하철호선ID (1001:1호선, 1002:2호선, 1003:3호선, 1004:4호선, 1005:5호선 10"
+   },
+   {
+    "name": "updnLine",
+    "desc": "상하행선구분 (0 : 상행/내선, 1 : 하행/외선)"
+   },
+   {
+    "name": "trainLineNm",
+    "desc": "도착지방면 (성수행(목적지역) - 구로디지털단지방면(다음역))"
+   },
+   {
+    "name": "statnFid",
+    "desc": "이전지하철역ID"
+   },
+   {
+    "name": "statnTid",
+    "desc": "다음지하철역ID"
+   },
+   {
+    "name": "statnId",
+    "desc": "지하철역ID"
+   },
+   {
+    "name": "statnNm",
+    "desc": "지하철역명"
+   },
+   {
+    "name": "trnsitCo",
+    "desc": "환승노선수"
+   },
+   {
+    "name": "ordkey",
+    "desc": "도착예정열차순번 (상하행코드(1자리), 순번(첫번째, 두번째 열차 , 1자리), 첫번째 도착예정 정류장 - "
+   },
+   {
+    "name": "subwayList",
+    "desc": "연계호선ID (1002, 1007 등 연계대상 호선ID)"
+   },
+   {
+    "name": "statnList",
+    "desc": "연계지하철역ID (1002000233, 1007000000)"
+   },
+   {
+    "name": "btrainSttus",
+    "desc": "열차종류 (급행,ITX)"
+   },
+   {
+    "name": "barvlDt",
+    "desc": "열차도착예정시간 (단위:초)"
+   },
+   {
+    "name": "btrainNo",
+    "desc": "열차번호 (현재운행하고 있는 호선별 열차번호)"
+   },
+   {
+    "name": "bstatnId",
+    "desc": "종착지하철역ID"
+   },
+   {
+    "name": "bstatnNm",
+    "desc": "종착지하철역명"
+   },
+   {
+    "name": "recptnDt",
+    "desc": "열차도착정보를 생성한 시각"
+   },
+   {
+    "name": "arvlMsg2",
+    "desc": "첫번째도착메세지 (도착, 출발 , 진입 등)"
+   },
+   {
+    "name": "arvlMsg3",
+    "desc": "두번째도착메세지 (종합운동장 도착, 12분 후 (광명사거리) 등)"
+   },
+   {
+    "name": "arvlCd",
+    "desc": "도착코드 (0:진입, 1:도착, 2:출발, 3:전역출발, 4:전역진입, 5:전역도착, 99:운행중)"
+   },
+   {
+    "name": "lstcarAt",
+    "desc": "막차여부 (1:막차, 0:아님) 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-12601",
+  "title": "서울시 지하철 실시간 열차 위치정보",
+  "group": "지하철 운행정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "host": "swopenAPI.seoul.go.kr",
+  "service": "realtimePosition",
+  "sample_tail": "1호선",
+  "params": [
+   {
+    "name": "subwayNm",
+    "type": "STRING(필수)",
+    "desc": "지하철호선명 지하철호선명"
+   }
+  ],
+  "fields": [
+   {
+    "name": "subwayId",
+    "desc": "지하철호선ID (1001:1호선, 1002:2호선, 1003:3호선, 1004:4호선, 1005:5호선 10"
+   },
+   {
+    "name": "subwayNm",
+    "desc": "지하철호선명"
+   },
+   {
+    "name": "statnId",
+    "desc": "지하철역ID"
+   },
+   {
+    "name": "statnNm",
+    "desc": "지하철역명"
+   },
+   {
+    "name": "trainNo",
+    "desc": "열차번호"
+   },
+   {
+    "name": "lastRecptnDt",
+    "desc": "최종수신날짜"
+   },
+   {
+    "name": "recptnDt",
+    "desc": "최종수신시간"
+   },
+   {
+    "name": "updnLine",
+    "desc": "상하행선구분 (0 : 상행/내선, 1 : 하행/외선)"
+   },
+   {
+    "name": "statnTid",
+    "desc": "종착지하철역ID"
+   },
+   {
+    "name": "statnTnm",
+    "desc": "종착지하철역명"
+   },
+   {
+    "name": "trainSttus",
+    "desc": "열차상태구분 (0:진입 1:도착, 2:출발, 3:전역출발)"
+   },
+   {
+    "name": "directAt",
+    "desc": "급행여부 (1:급행, 0:아님, 7:특급)"
+   },
+   {
+    "name": "lstcarAt",
+    "desc": "막차여부 (1:막차, 0:아님) 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-21212",
+  "title": "서울시 지하철역 엘리베이터 위치정보",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "tbTraficElvtr",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "NODE_TYPE",
+    "desc": "노드링크 유형"
+   },
+   {
+    "name": "NODE_WKT",
+    "desc": "노드 WKT"
+   },
+   {
+    "name": "NODE_ID",
+    "desc": "노드 ID"
+   },
+   {
+    "name": "NODE_TYPE_CD",
+    "desc": "노드 유형 코드"
+   },
+   {
+    "name": "SGG_CD",
+    "desc": "시군구코드"
+   },
+   {
+    "name": "SGG_NM",
+    "desc": "시군구명"
+   },
+   {
+    "name": "EMD_CD",
+    "desc": "읍면동코드"
+   },
+   {
+    "name": "EMD_NM",
+    "desc": "읍면동명"
+   },
+   {
+    "name": "SBWY_STN_CD",
+    "desc": "지하철역코드"
+   },
+   {
+    "name": "SBWY_STN_NM",
+    "desc": "지하철역명 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-21213",
+  "title": "서울시 지하철역 연계 지하도 공간정보",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "tbTraficUndpass",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "NODE_TYPE",
+    "desc": "노드링크 유형"
+   },
+   {
+    "name": "NODE_WKT",
+    "desc": "노드 WKT"
+   },
+   {
+    "name": "NODE_ID",
+    "desc": "노드 ID"
+   },
+   {
+    "name": "NODE_TYPE_CD",
+    "desc": "노드 유형 코드"
+   },
+   {
+    "name": "LNKG_WKT",
+    "desc": "링크 WKT"
+   },
+   {
+    "name": "LNKG_ID",
+    "desc": "링크 ID"
+   },
+   {
+    "name": "LNKG_TYPE_CD",
+    "desc": "링크 유형 코드"
+   },
+   {
+    "name": "BGNG_LNKG_ID",
+    "desc": "시작노드 ID"
+   },
+   {
+    "name": "END_LNKG_ID",
+    "desc": "종료노드 ID"
+   },
+   {
+    "name": "LNKG_LEN",
+    "desc": "링크 길이"
+   },
+   {
+    "name": "SGG_CD",
+    "desc": "시군구코드"
+   },
+   {
+    "name": "SGG_NM",
+    "desc": "시군구명"
+   },
+   {
+    "name": "EMD_CD",
+    "desc": "읍면동코드"
+   },
+   {
+    "name": "EMD_NM",
+    "desc": "읍면동명"
+   },
+   {
+    "name": "SBWY_STN_CD",
+    "desc": "지하철역코드"
+   },
+   {
+    "name": "SBWY_STN_NM",
+    "desc": "지하철역명"
+   },
+   {
+    "name": "LIFT",
+    "desc": "리프트"
+   },
+   {
+    "name": "ELVT",
+    "desc": "엘리베이터 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-21211",
+  "title": "서울시 지하철 출입구 리프트 위치정보",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "tbTraficEntrcLft",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [],
+  "fields": [
+   {
+    "name": "NODE_TYPE",
+    "desc": "노드링크 유형"
+   },
+   {
+    "name": "NODE_WKT",
+    "desc": "노드 WKT"
+   },
+   {
+    "name": "NODE_ID",
+    "desc": "노드 ID"
+   },
+   {
+    "name": "NODE_TYPE_CD",
+    "desc": "노드 유형 코드"
+   },
+   {
+    "name": "SGG_CD",
+    "desc": "시군구코드"
+   },
+   {
+    "name": "SGG_NM",
+    "desc": "시군구명"
+   },
+   {
+    "name": "EMD_CD",
+    "desc": "읍면동코드"
+   },
+   {
+    "name": "EMD_NM",
+    "desc": "읍면동명"
+   },
+   {
+    "name": "SBWY_STN_CD",
+    "desc": "지하철역코드"
+   },
+   {
+    "name": "SBWY_STN_NM",
+    "desc": "지하철역명 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-12036",
+  "title": "서울교통공사_역명의 유래",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "TbSeoulmetroStOrigin",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "STTN",
+    "type": "STRING(선택)",
+    "desc": "지하철역명"
+   }
+  ],
+  "fields": [
+   {
+    "name": "SUBW_ID",
+    "desc": "지하철역ID"
+   },
+   {
+    "name": "STTN",
+    "desc": "지하철역명"
+   },
+   {
+    "name": "SBWY_ROUT_LN",
+    "desc": "호선"
+   },
+   {
+    "name": "STTN_ORGN",
+    "desc": "역명유래 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-12035",
+  "title": "서울교통공사_역주소 및 전화번호",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "StationAdresTelno",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "SBWY_ROUT_LN",
+    "type": "STRING(선택)",
+    "desc": "호선 문자열 입력 SBWY_STNS_NM"
+   }
+  ],
+  "fields": [
+   {
+    "name": "SBWY_ROUT_LN",
+    "desc": "호선"
+   },
+   {
+    "name": "SBWY_STNS_NM",
+    "desc": "역명"
+   },
+   {
+    "name": "OLD_ADDR",
+    "desc": "구주소"
+   },
+   {
+    "name": "ROAD_NM_ADDR",
+    "desc": "도로명주소"
+   },
+   {
+    "name": "TELNO",
+    "desc": "전화번호 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-101",
+  "title": "서울교통공사_역코드로 지하철 열차 시간표 검색",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "SearchSTNTimeTableByIDService",
+  "sample_tail": "0309/1/1/",
+  "host": "openAPI.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "STATION_CD",
+    "type": "STRING(필수)",
+    "desc": "전철역코드 전철역코드 문자값 WEEK_TAG"
+   },
+   {
+    "name": "INOUT_TAG",
+    "type": "STRING(필수)",
+    "desc": "상/하행선 선택"
+   }
+  ],
+  "fields": [
+   {
+    "name": "LINE_NUM",
+    "desc": "호선"
+   },
+   {
+    "name": "FR_CODE",
+    "desc": "외부코드 (외부코드는 지하철에 역 이름과 함께 적혀있는 역번호로, 외국인의 경우 역명보다 역번호로 문의를 하"
+   },
+   {
+    "name": "STATION_CD",
+    "desc": "전철역코드"
+   },
+   {
+    "name": "STATION_NM",
+    "desc": "전철역명"
+   },
+   {
+    "name": "TRAIN_NO",
+    "desc": "열차번호"
+   },
+   {
+    "name": "ARRIVETIME",
+    "desc": "도착시간"
+   },
+   {
+    "name": "LEFTTIME",
+    "desc": "출발시간"
+   },
+   {
+    "name": "ORIGINSTATION",
+    "desc": "출발지하철역코드"
+   },
+   {
+    "name": "DESTSTATION",
+    "desc": "도착지하철역코드"
+   },
+   {
+    "name": "SUBWAYSNAME",
+    "desc": "출발지하철역명"
+   },
+   {
+    "name": "SUBWAYENAME",
+    "desc": "도착지하철역명"
+   },
+   {
+    "name": "WEEK_TAG",
+    "desc": "요일"
+   },
+   {
+    "name": "INOUT_TAG",
+    "desc": "상/하행선"
+   },
+   {
+    "name": "FL_FLAG",
+    "desc": "플러그"
+   },
+   {
+    "name": "DESTSTATION2",
+    "desc": "도착역 코드2"
+   },
+   {
+    "name": "EXPRESS_YN",
+    "desc": "급행선 (G:일반(general) D: 급행(direct))"
+   },
+   {
+    "name": "BRANCH_LINE",
+    "desc": "지선 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15492",
+  "title": "서울교통공사_지하철 호선별 첫차와 막차 정보(전철역코드,외부코드)",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "SearchFirstAndLastTrainbyLineServiceNew",
+  "sample_tail": "01호선/1/1/",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "SBWY_ROUT_LN",
+    "type": "STRING(필수)",
+    "desc": "호선 1호선, 2호선, 3호선,"
+   },
+   {
+    "name": "UPLN_DNLN",
+    "type": "STRING(필수)",
+    "desc": "상/하행선 상행,내선:1, 하행,외선:2 DOW"
+   },
+   {
+    "name": "SUBW_CD",
+    "type": "STRING(선택)",
+    "desc": "전철역코드 전철역코드(공백가능) OTSD_CD STRING(선택)"
+   }
+  ],
+  "fields": [
+   {
+    "name": "SBWY_ROUT_LN",
+    "desc": "호선"
+   },
+   {
+    "name": "UPLN_DNLN",
+    "desc": "상/하행선"
+   },
+   {
+    "name": "DOW",
+    "desc": "요일"
+   },
+   {
+    "name": "SUBW_CD",
+    "desc": "전철역코드"
+   },
+   {
+    "name": "OTSD_CD",
+    "desc": "외부코드"
+   },
+   {
+    "name": "STTN",
+    "desc": "전철역명"
+   },
+   {
+    "name": "FSTT_HRM",
+    "desc": "첫차시간"
+   },
+   {
+    "name": "FSTT_DPTRE_STTN_CD",
+    "desc": "첫차출발역코드"
+   },
+   {
+    "name": "FSTT_ARVL_STTN_CD",
+    "desc": "첫차도착역코드"
+   },
+   {
+    "name": "FSTT_DPTRE_STTN",
+    "desc": "첫차출발역명"
+   },
+   {
+    "name": "FSTT_ARVL_STTN",
+    "desc": "첫차도착역명"
+   },
+   {
+    "name": "LSTTM_HRM",
+    "desc": "막차시간"
+   },
+   {
+    "name": "LSTTM_DPTRE_STTN_CD",
+    "desc": "막차출발역코드"
+   },
+   {
+    "name": "LSTTM_ARVL_CD",
+    "desc": "막차도착역코드"
+   },
+   {
+    "name": "LSTTM_DPTRE_STTN",
+    "desc": "막차출발역명"
+   },
+   {
+    "name": "LSTTM_ARVL_STTN",
+    "desc": "막차도착역명 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-15442",
+  "title": "서울교통공사_노선별 지하철역 정보",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "SearchSTNBySubwayLineInfo",
+  "sample_tail": "",
+  "host": "openapi.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "STATION_CD",
+    "type": "STRING(선택)",
+    "desc": "전철역코드 STATION_NM STRING(선택) 전철역명"
+   },
+   {
+    "name": "LINE_NUM",
+    "type": "STRING(선택)",
+    "desc": "호선"
+   }
+  ],
+  "fields": [
+   {
+    "name": "STATION_CD",
+    "desc": "전철역코드"
+   },
+   {
+    "name": "STATION_NM",
+    "desc": "전철역명"
+   },
+   {
+    "name": "STATION_NM_ENG",
+    "desc": "전철명명(영문)"
+   },
+   {
+    "name": "LINE_NUM",
+    "desc": "호선"
+   },
+   {
+    "name": "FR_CODE",
+    "desc": "외부코드"
+   },
+   {
+    "name": "STATION_NM_CHN",
+    "desc": "전철명명(중문)"
+   },
+   {
+    "name": "STATION_NM_JPN",
+    "desc": "전철명명(일문) 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-108",
+  "title": "서울교통공사_역외부코드로 지하철 막차 시간표 검색",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "SearchLastTrainTimeByFRCodeService",
+  "sample_tail": "122/1/1/",
+  "host": "openAPI.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "FR_CODE",
+    "type": "STRING(필수)",
+    "desc": "외부코드 외부코드 문자값 WEEK_TAG"
+   },
+   {
+    "name": "INOUT_TAG",
+    "type": "STRING(필수)",
+    "desc": "상/하행선 선택"
+   }
+  ],
+  "fields": [
+   {
+    "name": "FR_CODE",
+    "desc": "외부코드 (외부코드는 지하철에 역 이름과 함께 적혀있는 역번호로, 외국인의 경우 역명보다 역번호로 문의를 하"
+   },
+   {
+    "name": "STATION_CD",
+    "desc": "전철역코드"
+   },
+   {
+    "name": "STATION_NM",
+    "desc": "전철역명"
+   },
+   {
+    "name": "SUBWAYENAME",
+    "desc": "종착역명"
+   },
+   {
+    "name": "LEFTTIME",
+    "desc": "출발시간"
+   },
+   {
+    "name": "WEEK_TAG",
+    "desc": "요일"
+   },
+   {
+    "name": "INOUT_TAG",
+    "desc": "상/하행선 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-109",
+  "title": "서울시 역코드로 지하철 막차시간표 정보 검색",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "SearchLastTrainTimeByIDService",
+  "sample_tail": "1016/1/1/",
+  "host": "openAPI.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "STATION_CD",
+    "type": "STRING(필수)",
+    "desc": "전철역코드 전철역코드 문자값 WEEK_TAG"
+   },
+   {
+    "name": "INOUT_TAG",
+    "type": "STRING(필수)",
+    "desc": "상/하행선 선택"
+   }
+  ],
+  "fields": [
+   {
+    "name": "FR_CODE",
+    "desc": "외부코드 (외부코드는 지하철에 역 이름과 함께 적혀있는 역번호로, 외국인의 경우 역명보다 역번호로 문의를 하"
+   },
+   {
+    "name": "STATION_CD",
+    "desc": "전철역코드"
+   },
+   {
+    "name": "STATION_NM",
+    "desc": "전철역명"
+   },
+   {
+    "name": "SUBWAYENAME",
+    "desc": "종착역명"
+   },
+   {
+    "name": "LEFTTIME",
+    "desc": "출발시간"
+   },
+   {
+    "name": "WEEK_TAG",
+    "desc": "요일"
+   },
+   {
+    "name": "INOUT_TAG",
+    "desc": "상/하행선"
+   },
+   {
+    "name": "WORK_DTTM",
+    "desc": "데이터 수집일시 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-110",
+  "title": "서울교통공사_역코드로 지하철 막차 시간표 검색",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "SearchSTNTimeTableByFRCodeService",
+  "sample_tail": "132/1/1/",
+  "host": "openAPI.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "FR_CODE",
+    "type": "STRING(필수)",
+    "desc": "외부코드 외부코드 문자값 WEEK_TAG"
+   },
+   {
+    "name": "INOUT_TAG",
+    "type": "STRING(필수)",
+    "desc": "상/하행선 선택"
+   }
+  ],
+  "fields": [
+   {
+    "name": "LINE_NUM",
+    "desc": "호선"
+   },
+   {
+    "name": "FR_CODE",
+    "desc": "외부코드 (외부코드는 지하철에 역 이름과 함께 적혀있는 역번호로, 외국인의 경우 역명보다 역번호로 문의를 하"
+   },
+   {
+    "name": "STATION_CD",
+    "desc": "전철역코드"
+   },
+   {
+    "name": "STATION_NM",
+    "desc": "전철역명"
+   },
+   {
+    "name": "TRAIN_NO",
+    "desc": "열차번호"
+   },
+   {
+    "name": "ARRIVETIME",
+    "desc": "도착시간"
+   },
+   {
+    "name": "LEFTTIME",
+    "desc": "출발시간"
+   },
+   {
+    "name": "ORIGINSTATION",
+    "desc": "출발역코드"
+   },
+   {
+    "name": "DESTSTATION",
+    "desc": "종착역코드"
+   },
+   {
+    "name": "SUBWAYSNAME",
+    "desc": "출발역명"
+   },
+   {
+    "name": "SUBWAYENAME",
+    "desc": "종착역명"
+   },
+   {
+    "name": "WEEK_TAG",
+    "desc": "요일"
+   },
+   {
+    "name": "INOUT_TAG",
+    "desc": "상/하행선"
+   },
+   {
+    "name": "FL_FLAG",
+    "desc": "첫/막차구분"
+   },
+   {
+    "name": "DESTSTATION2",
+    "desc": "도착역 코드2"
+   },
+   {
+    "name": "EXPRESS_YN",
+    "desc": "급행여부"
+   },
+   {
+    "name": "BRANCH_LINE",
+    "desc": "지선 샘플 테스트 Sample 결과확인 Call URL 요청주소"
+   }
+  ]
+ },
+ {
+  "oa": "OA-121",
+  "title": "서울교통공사_역명 지하철역 검색",
+  "group": "지하철역정보",
+  "has_api": false,
+  "has_file": false,
+  "external_link": "https://www.data.go.kr/tcs/dor/insertDataOfferReqstProcssView.do",
+  "service": "SearchInfoBySubwayNameService",
+  "sample_tail": "동대문역사문화공원/",
+  "host": "openAPI.seoul.go.kr:8088",
+  "params": [
+   {
+    "name": "STATION_NM",
+    "type": "STRING(선택)",
+    "desc": "전철역명 전철역명 문자값"
+   }
+  ],
+  "fields": [
+   {
+    "name": "STATION_CD",
+    "desc": "전철역코드"
+   },
+   {
+    "name": "STATION_NM",
+    "desc": "전철역명"
+   },
+   {
+    "name": "LINE_NUM",
+    "desc": "호선"
+   },
+   {
+    "name": "FR_CODE",
+    "desc": "외부코드 (외부코드는 지하철에 역 이름과 함께 적혀있는 역번호로, 외국인의 경우 역명보다 역번호로 문의를 하"
+   }
+  ]
+ }
+]

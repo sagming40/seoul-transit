@@ -1,0 +1,218 @@
+{
+ "busRoute": {
+  "service": "busRoute",
+  "tail": "",
+  "total": 720,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 720,
+  "at": "2026-12-06T17:37:56"
+ },
+ "busStopLocationXyInfo": {
+  "service": "busStopLocationXyInfo",
+  "tail": "",
+  "total": 11223,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 11223,
+  "at": "2026-12-06T17:37:59"
+ },
+ "busRteInfo": {
+  "service": "busRteInfo",
+  "tail": "",
+  "total": 83519,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 83519,
+  "at": "2026-12-06T17:38:24"
+ },
+ "CardBusStatisticsServiceNew": {
+  "service": "CardBusStatisticsServiceNew",
+  "tail": "20261201",
+  "total": 41707,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 41707,
+  "at": "2026-12-06T17:38:37"
+ },
+ "RegionInfo": {
+  "service": "RegionInfo",
+  "tail": "",
+  "total": 25,
+  "code": "INFO-000",
+  "format": "xml",
+  "saved_rows": 25,
+  "at": "2026-12-06T17:38:37"
+ },
+ "RoadDivInfo": {
+  "service": "RoadDivInfo",
+  "tail": "",
+  "total": 4,
+  "code": "INFO-000",
+  "format": "xml",
+  "saved_rows": 4,
+  "at": "2026-12-06T17:38:37"
+ },
+ "roadFuncTypeInfo": {
+  "service": "roadFuncTypeInfo",
+  "tail": "",
+  "total": 509,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 509,
+  "at": "2026-12-06T17:38:38"
+ },
+ "AccMainCode": {
+  "service": "AccMainCode",
+  "tail": "",
+  "total": 13,
+  "code": "INFO-000",
+  "format": "xml",
+  "saved_rows": 13,
+  "at": "2026-12-06T17:38:38"
+ },
+ "AccSubCode": {
+  "service": "AccSubCode",
+  "tail": "",
+  "total": 43,
+  "code": "INFO-000",
+  "format": "xml",
+  "saved_rows": 43,
+  "at": "2026-12-06T17:38:38"
+ },
+ "SpotInfo": {
+  "service": "SpotInfo",
+  "tail": "",
+  "total": 139,
+  "code": "INFO-000",
+  "format": "xml",
+  "saved_rows": 139,
+  "at": "2026-12-06T17:38:38"
+ },
+ "trafficSvcLinkInfo": {
+  "service": "trafficSvcLinkInfo",
+  "tail": "",
+  "total": 45274,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 45274,
+  "at": "2026-12-06T17:38:51"
+ },
+ "trafficMlrdLinkInfo": {
+  "service": "trafficMlrdLinkInfo",
+  "tail": "",
+  "total": 11535,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 11535,
+  "at": "2026-12-06T17:38:54"
+ },
+ "RoadInfo": {
+  "service": "RoadInfo",
+  "tail": "4 args",
+  "total": 532,
+  "code": "INFO-000",
+  "format": "looped",
+  "saved_rows": 532,
+  "at": "2026-12-06T17:38:55"
+ },
+ "LinkWithLoad": {
+  "service": "LinkWithLoad",
+  "tail": "532 args",
+  "total": 5337,
+  "code": "INFO-000",
+  "format": "looped",
+  "saved_rows": 5337,
+  "at": "2026-12-06T17:41:47"
+ },
+ "subwayStationMaster": {
+  "service": "subwayStationMaster",
+  "tail": "",
+  "total": 784,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 784,
+  "at": "2026-12-06T17:41:47"
+ },
+ "SearchSTNBySubwayLineInfo": {
+  "service": "SearchSTNBySubwayLineInfo",
+  "tail": "",
+  "total": 799,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 799,
+  "at": "2026-12-06T17:41:47"
+ },
+ "SearchInfoBySubwayNameService": {
+  "service": "SearchInfoBySubwayNameService",
+  "tail": "",
+  "total": 799,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 799,
+  "at": "2026-12-06T17:41:47"
+ },
+ "tbTraficElvtr": {
+  "service": "tbTraficElvtr",
+  "tail": "",
+  "total": 552,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 552,
+  "at": "2026-12-06T17:41:47"
+ },
+ "tbTraficUndpass": {
+  "service": "tbTraficUndpass",
+  "tail": "",
+  "total": 6563,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 6563,
+  "at": "2026-12-06T17:41:49"
+ },
+ "tbTraficEntrcLft": {
+  "service": "tbTraficEntrcLft",
+  "tail": "",
+  "total": 83,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 83,
+  "at": "2026-12-06T17:41:49"
+ },
+ "TbSeoulmetroStOrigin": {
+  "service": "TbSeoulmetroStOrigin",
+  "tail": "",
+  "total": 274,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 274,
+  "at": "2026-12-06T17:41:50"
+ },
+ "StationAdresTelno": {
+  "service": "StationAdresTelno",
+  "tail": "",
+  "total": 289,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 289,
+  "at": "2026-12-06T17:41:50"
+ },
+ "CardSubwayStatsNew": {
+  "service": "CardSubwayStatsNew",
+  "tail": "20261201",
+  "total": 617,
+  "code": "INFO-000",
+  "format": "json",
+  "saved_rows": 617,
+  "at": "2026-12-06T17:41:50"
+ },
+ "SearchFirstAndLastTrainbyLineServiceNew": {
+  "service": "SearchFirstAndLastTrainbyLineServiceNew",
+  "tail": "54 args",
+  "total": 2677,
+  "code": "INFO-000",
+  "format": "looped",
+  "saved_rows": 2677,
+  "at": "2026-12-06T17:42:29"
+ }
+}

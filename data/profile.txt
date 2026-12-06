@@ -1,0 +1,267 @@
+
+## AccMainCode  rows=13
+  acc_type                     empty=  0.0% uniq=    13 ex=A01
+  acc_type_nm                  empty=  0.0% uniq=    13 ex=교통사고
+
+## AccSubCode  rows=43
+  acc_dtype                    empty=  0.0% uniq=    43 ex=05B01
+  acc_dtype_nm                 empty=  0.0% uniq=    43 ex=소형낙하물
+
+## busRoute  rows=720
+  RTE_NM                       empty=  0.0% uniq=   720 ex=0017
+  RTE_ID                       empty=  0.0% uniq=   720 ex=100100124
+
+## busRteInfo  rows=83519
+  ROUTE_ID                     empty=  0.0% uniq=   720 ex=100100026
+  RTE_NM                       empty=  0.0% uniq=   721 ex=147
+  SN                           empty=  0.0% uniq=   188 ex=1
+  NODE_ID                      empty=  0.0% uniq= 12910 ex=110000384
+  ARS_ID                       empty=  0.0% uniq= 12861 ex=11486
+  STATION_NM                   empty=  0.0% uniq=  8584 ex=월계동진아교통
+  XCRD                         empty=  0.0% uniq= 12982 ex=127.06447
+  YCRD                         empty=  0.0% uniq= 12961 ex=37.627618
+
+## busStopLocationXyInfo  rows=11223
+  STOPS_NO                     empty=  0.0% uniq= 11223 ex=123000689
+  STOPS_NM                     empty=  0.0% uniq=  7395 ex=한강버스.잠실선착장
+  XCRD                         empty=  0.0% uniq= 11212 ex=127.084778
+  YCRD                         empty=  0.0% uniq= 11210 ex=37.518944
+  NODE_ID                      empty=  0.0% uniq= 11223 ex=00001
+  STOPS_TYPE                   empty=  0.0% uniq=     6 ex=한강선착장
+
+## CardBusStatisticsServiceNew  rows=41707
+  USE_YMD                      empty=  0.0% uniq=     1 ex=20261201
+  RTE_ID                       empty=  0.0% uniq=   684 ex=11110001
+  RTE_NO                       empty=  0.0% uniq=   669 ex=100
+  RTE_NM                       empty=  0.0% uniq=   684 ex=100번(하계동~용산구청)
+  STOPS_ID                     empty=  0.0% uniq= 12470 ex=100000003
+  STOPS_ARS_NO                 empty=  0.0% uniq= 12308 ex=01003
+  SBWY_STNS_NM                 empty=  0.0% uniq= 37100 ex=명륜3가.성대입구(00030)
+  GTON_TNOPE                   empty=  0.0% uniq=  1092 ex=155.0
+  GTOFF_TNOPE                  empty=  0.0% uniq=  1026 ex=233.0
+  REG_YMD                      empty=  0.0% uniq=     1 ex=20261204
+
+## CardSubwayStatsNew  rows=617
+  USE_YMD                      empty=  0.0% uniq=     1 ex=20261201
+  SBWY_ROUT_LN_NM              empty=  0.0% uniq=    27 ex=1호선
+  SBWY_STNS_NM                 empty=  0.0% uniq=   528 ex=서울역
+  GTON_TNOPE                   empty=  0.0% uniq=   609 ex=84406
+  GTOFF_TNOPE                  empty=  0.0% uniq=   606 ex=80288
+  REG_YMD                      empty=  0.0% uniq=     1 ex=20261204
+
+## LinkWithLoad  rows=5337
+  axis_cd                      empty=  0.0% uniq=   532 ex=1
+  axis_dir                     empty=  0.0% uniq=     2 ex=상행
+  link_seq                     empty=  0.0% uniq=    45 ex=1
+  link_id                      empty=  0.0% uniq=  5337 ex=1080012200
+  _arg                         empty=  0.0% uniq=   532 ex=1
+
+## RegionInfo  rows=25
+  reg_cd                       empty=  0.0% uniq=    25 ex=100
+  reg_name                     empty=  0.0% uniq=    25 ex=종로구
+
+## RoadDivInfo  rows=4
+  road_div_cd                  empty=  0.0% uniq=     4 ex=02
+  road_div_nm                  empty=  0.0% uniq=     4 ex=도시고속도로
+
+## roadFuncTypeInfo  rows=509
+  ROAD_CODE                    empty=  0.0% uniq=   509 ex=536
+  ROAD_NM                      empty=  0.0% uniq=   509 ex=강남순환로
+  FUNC_CODE                    empty=  0.0% uniq=     4 ex=2
+  FUNC_NM                      empty=  0.0% uniq=     4 ex=도시고속도로
+
+## RoadInfo  rows=532
+  road_div_cd                  empty=  0.0% uniq=     4 ex=02
+  axis_cd                      empty=  0.0% uniq=   532 ex=124
+  axis_name                    empty=  0.0% uniq=   532 ex=동부간선도로
+  _arg                         empty=  0.0% uniq=     4 ex=02
+
+## rt_AccInfo  rows=8
+  acc_id                       empty=  0.0% uniq=     8 ex=1071788
+  occr_date                    empty=  0.0% uniq=     3 ex=20260407
+  occr_time                    empty=  0.0% uniq=     7 ex=1000
+  exp_clr_date                 empty=  0.0% uniq=     3 ex=20270301
+  exp_clr_time                 empty=  0.0% uniq=     4 ex=000000
+  acc_type                     empty=  0.0% uniq=     4 ex=A04
+  acc_dtype                    empty=  0.0% uniq=     4 ex=04B01
+  link_id                      empty=  0.0% uniq=     8 ex=1220031600
+  grs80tm_x                    empty=  0.0% uniq=     8 ex=206076.7132692197
+  grs80tm_y                    empty=  0.0% uniq=     8 ex=446245.6950463236
+  acc_info                     empty=  0.0% uniq=     8 ex=탄천나들목 및 봉은교 구조개선공사-일시 : 26.4.7(화)10:00~
+  acc_road_code                empty=  0.0% uniq=     2 ex=009
+
+## rt_realtimePosition  rows=459
+  beginRow                     empty=100.0% uniq=     1 ex= <-- 빈값
+  endRow                       empty=100.0% uniq=     1 ex= <-- 빈값
+  curPage                      empty=100.0% uniq=     1 ex= <-- 빈값
+  pageRow                      empty=100.0% uniq=     1 ex= <-- 빈값
+  totalCount                   empty=  0.0% uniq=    15 ex=80
+  rowNum                       empty=  0.0% uniq=    80 ex=1
+  selectedCount                empty=  0.0% uniq=    15 ex=80
+  subwayId                     empty=  0.0% uniq=    18 ex=1001
+  subwayNm                     empty=  0.0% uniq=    18 ex=1호선
+  statnId                      empty=  0.0% uniq=   354 ex=1001080163
+  statnNm                      empty=  0.0% uniq=   304 ex=서정리
+  trainNo                      empty=  0.0% uniq=   439 ex=1940
+  lastRecptnDt                 empty=  0.0% uniq=     1 ex=20261206
+  recptnDt                     empty=  0.0% uniq=   163 ex=2026-12-06 17:39:09
+  updnLine                     empty=  0.0% uniq=     2 ex=0
+  statnTid                     empty=  0.0% uniq=    80 ex=1001000124
+  statnTnm                     empty=  0.0% uniq=    71 ex=청량리
+  trainSttus                   empty=  0.0% uniq=     4 ex=1
+  directAt                     empty=  0.0% uniq=     3 ex=1
+  lstcarAt                     empty=  0.0% uniq=     1 ex=0
+
+## rt_realtimeStationArrival  rows=1045
+  beginRow                     empty=100.0% uniq=     1 ex= <-- 빈값
+  endRow                       empty=100.0% uniq=     1 ex= <-- 빈값
+  curPage                      empty=100.0% uniq=     1 ex= <-- 빈값
+  pageRow                      empty=100.0% uniq=     1 ex= <-- 빈값
+  totalCount                   empty=  0.0% uniq=     4 ex=2933
+  rowNum                       empty=  0.0% uniq=   999 ex=1
+  selectedCount                empty=  0.0% uniq=     4 ex=999
+  subwayId                     empty=  0.0% uniq=    19 ex=1009
+  subwayNm                     empty=100.0% uniq=     1 ex= <-- 빈값
+  updnLine                     empty=  0.0% uniq=     4 ex=하행
+  trainLineNm                  empty=  0.0% uniq=   880 ex=개화행 - 석촌방면
+  subwayHeading                empty=100.0% uniq=     1 ex= <-- 빈값
+  statnFid                     empty=  0.0% uniq=   663 ex=1009000935
+  statnTid                     empty=  0.0% uniq=   661 ex=1009000933
+  statnId                      empty=  0.0% uniq=   681 ex=1009000934
+  statnNm                      empty=  0.0% uniq=   554 ex=송파나루
+  trainCo                      empty=100.0% uniq=     1 ex= <-- 빈값
+  trnsitCo                     empty=  0.0% uniq=     6 ex=0
+  ordkey                       empty=  0.0% uniq=   387 ex=01000개화0
+  subwayList                   empty=  0.0% uniq=   100 ex=1009
+  statnList                    empty=  0.0% uniq=   592 ex=1009000931
+  btrainSttus                  empty=  0.0% uniq=     3 ex=일반
+  barvlDt                      empty=  0.0% uniq=    76 ex=20
+  btrainNo                     empty=  0.0% uniq=   271 ex=9139
+  bstatnId                     empty=  0.0% uniq=    53 ex=1009000901
+  bstatnNm                     empty=  0.0% uniq=    49 ex=개화
+  recptnDt                     empty=  0.0% uniq=   136 ex=2026-12-06 17:42:53
+  arvlMsg2                     empty=  0.0% uniq=   755 ex=송파나루 도착
+  arvlMsg3                     empty=  0.0% uniq=   238 ex=송파나루
+  arvlCd                       empty=  0.0% uniq=     7 ex=1
+  lstcarAt                     empty=  0.0% uniq=     1 ex=0
+  _arg                         empty=  0.0% uniq=     4 ex=ALL
+
+## rt_TrafficInfo  rows=197
+  link_id                      empty=  0.0% uniq=   197 ex=1080012200
+  prcs_spd                     empty=  0.0% uniq=   129 ex=33.1
+  prcs_trv_time                empty=  0.0% uniq=   116 ex=128
+
+## SearchFirstAndLastTrainbyLineServiceNew  rows=2677
+  SBWY_ROUT_LN                 empty=  0.0% uniq=     9 ex=01호선
+  UPLN_DNLN                    empty=  0.0% uniq=     2 ex=1
+  DOW                          empty=  0.0% uniq=     3 ex=1
+  SUBW_CD                      empty=  0.0% uniq=   458 ex=1913
+  OTSD_CD                      empty=  0.0% uniq=   458 ex=103
+  STTN                         empty=  0.0% uniq=   405 ex=동두천중앙
+  FSTT_HRM                     empty=  0.0% uniq=   253 ex=054600
+  FSTT_DPTRE_STTN_CD           empty=  0.0% uniq=    92 ex=1019
+  FSTT_ARVL_STTN_CD            empty=  0.0% uniq=    37 ex=1919
+  FSTT_DPTRE_STTN              empty=  0.0% uniq=    90 ex=광운대
+  FSTT_ARVL_STTN               empty=  0.0% uniq=    37 ex=연천
+  LSTTM_HRM                    empty=  0.0% uniq=   456 ex=242800
+  LSTTM_DPTRE_STTN_CD          empty=  0.0% uniq=    36 ex=1812
+  LSTTM_ARVL_CD                empty=  0.0% uniq=    89 ex=1916
+  LSTTM_DPTRE_STTN             empty=  0.0% uniq=    36 ex=인천
+  LSTTM_ARVL_STTN              empty=  0.0% uniq=    87 ex=소요산
+  _arg                         empty=  0.0% uniq=    54 ex=01호선/1/1
+
+## SearchInfoBySubwayNameService  rows=799
+  STATION_CD                   empty=  0.0% uniq=   799 ex=1846
+  STATION_NM                   empty=  0.0% uniq=   655 ex=수원
+  LINE_NUM                     empty=  0.0% uniq=    24 ex=수인분당선
+  FR_CODE                      empty=  0.0% uniq=   799 ex=K245
+
+## SearchSTNBySubwayLineInfo  rows=799
+  STATION_CD                   empty=  0.0% uniq=   799 ex=1707
+  STATION_NM                   empty=  0.0% uniq=   655 ex=명학
+  STATION_NM_ENG               empty=  0.0% uniq=   660 ex=Myeonghak
+  LINE_NUM                     empty=  0.0% uniq=    24 ex=01호선
+  FR_CODE                      empty=  0.0% uniq=   799 ex=P148
+  STATION_NM_CHN               empty=  0.0% uniq=   682 ex=鸣鹤
+  STATION_NM_JPN               empty=  0.0% uniq=   670 ex=ミョンハク
+
+## SpotInfo  rows=139
+  spot_num                     empty=  0.0% uniq=   139 ex=A-01
+  spot_nm                      empty=  0.0% uniq=   139 ex=성산로(금화터널)
+  grs80tm_x                    empty=  0.0% uniq=   139 ex=195489
+  grs80tm_y                    empty=  0.0% uniq=   139 ex=452136
+
+## StationAdresTelno  rows=289
+  SBWY_ROUT_LN                 empty=  0.0% uniq=     9 ex=1호선
+  SBWY_STNS_NM                 empty=  0.0% uniq=   253 ex=서울
+  OLD_ADDR                     empty=  0.0% uniq=   289 ex=서울특별시 중구 남대문로5가 73-6 서울역(1호선)
+  ROAD_NM_ADDR                 empty=  0.0% uniq=   275 ex=서울특별시 중구 세종대로 지하2(남대문로 5가)
+  TELNO                        empty=  0.0% uniq=   281 ex=02-6110-1331
+
+## subwayStationMaster  rows=784
+  BLDN_ID                      empty=  0.0% uniq=   784 ex=0150
+  BLDN_NM                      empty=  0.0% uniq=   655 ex=서울역
+  ROUTE                        empty=  0.0% uniq=    39 ex=1호선
+  LAT                          empty=  0.0% uniq=   779 ex=37.556228
+  LOT                          empty=  0.0% uniq=   781 ex=126.972135
+
+## TbSeoulmetroStOrigin  rows=274
+  SUBW_ID                      empty=  0.0% uniq=   274 ex=2518
+  STTN                         empty=  0.0% uniq=   237 ex=화곡
+  SBWY_ROUT_LN                 empty=  0.0% uniq=     9 ex=05호선
+  STTN_ORGN                    empty=  0.0% uniq=   240 ex=예로부터 땅이 기름져 벼가 잘되는 마을이라 하여 붙여진 이름으로 누렇게 
+
+## tbTraficElvtr  rows=552
+  NODE_TYPE                    empty=  0.0% uniq=     1 ex=NODE
+  NODE_WKT                     empty=  0.0% uniq=   552 ex=POINT(127.01744971746365 37.573297049818
+  NODE_ID                      empty=  0.0% uniq=   552 ex=212659.0
+  NODE_TYPE_CD                 empty=  0.0% uniq=     3 ex=0
+  SGG_CD                       empty=  0.0% uniq=    25 ex=1111000000
+  SGG_NM                       empty=  0.0% uniq=    25 ex=종로구
+  EMD_CD                       empty=  0.0% uniq=   203 ex=1111017500
+  EMD_NM                       empty=  0.0% uniq=   203 ex=숭인동
+  SBWY_STN_CD                  empty=  0.0% uniq=   271 ex=268
+  SBWY_STN_NM                  empty=  0.0% uniq=   271 ex=동묘앞
+
+## tbTraficEntrcLft  rows=83
+  NODE_TYPE                    empty=  0.0% uniq=     1 ex=NODE
+  NODE_WKT                     empty=  0.0% uniq=    83 ex=POINT(126.98885283301232 37.572450820681
+  NODE_ID                      empty=  0.0% uniq=    83 ex=211639.0
+  NODE_TYPE_CD                 empty=  0.0% uniq=     2 ex=1
+  SGG_CD                       empty=  0.0% uniq=    15 ex=1111000000
+  SGG_NM                       empty=  0.0% uniq=    15 ex=종로구
+  EMD_CD                       empty=  0.0% uniq=    46 ex=1111013700
+  EMD_NM                       empty=  0.0% uniq=    46 ex=낙원동
+  SBWY_STN_CD                  empty=  0.0% uniq=    44 ex=265
+  SBWY_STN_NM                  empty=  0.0% uniq=    44 ex=종로3가
+
+## tbTraficUndpass  rows=6563
+  NODE_TYPE                    empty=  0.0% uniq=     2 ex=LINK
+  NODE_WKT                     empty= 46.8% uniq=  3492 ex=POINT(127.01748045507496 37.573626710362 <-- 빈값
+  NODE_ID                      empty=  0.0% uniq=  3492 ex=0.0
+  NODE_TYPE_CD                 empty= 46.8% uniq=     4 ex=1 <-- 빈값
+  LNKG_WKT                     empty= 53.2% uniq=  3073 ex=LINESTRING(126.99965918179605 37.5710062 <-- 빈값
+  LNKG_ID                      empty=  0.0% uniq=  3073 ex=23415.0
+  LNKG_TYPE_CD                 empty= 53.2% uniq=     4 ex=1000 <-- 빈값
+  BGNG_LNKG_ID                 empty=  0.0% uniq=  1907 ex=211792.0
+  END_LNKG_ID                  empty=  0.0% uniq=  2736 ex=211901.0
+  LNKG_LEN                     empty=  0.0% uniq=  2969 ex=16.422
+  SGG_CD                       empty=  0.0% uniq=    25 ex=1111000000
+  SGG_NM                       empty=  0.0% uniq=    25 ex=종로구
+  EMD_CD                       empty=  0.0% uniq=   274 ex=1111016100
+  EMD_NM                       empty=  0.0% uniq=   273 ex=종로4가
+  SBWY_STN_CD                  empty=  0.0% uniq=   299 ex=266
+  SBWY_STN_NM                  empty=  0.0% uniq=   299 ex=종로5가
+  LIFT                         empty=  0.0% uniq=     2 ex=0
+  ELVT                         empty=  0.0% uniq=     2 ex=0
+
+## trafficMlrdLinkInfo  rows=11535
+  SRVC_LINK_ID                 empty=  0.0% uniq=  5073 ex=1000000100
+  STD_LINK_NUM                 empty=  0.2% uniq=    14 ex=1
+  STD_LINK_ID                  empty=  0.0% uniq= 11535 ex=1000022501
+
+## trafficSvcLinkInfo  rows=45274
+  LINK_ID                      empty= 24.1% uniq=  5094 ex=1000000100 <-- 빈값
+  VER_SEQ                      empty= 24.1% uniq=   208 ex=1 <-- 빈값
+  GRS80TM_X                    empty= 24.1% uniq= 18103 ex=197521  <-- 빈값
+  GRS80TM_Y                    empty= 24.1% uniq= 16153 ex=452291  <-- 빈값
