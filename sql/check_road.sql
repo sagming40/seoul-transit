@@ -40,7 +40,7 @@ WITH p AS (
   GROUP BY 1, 2, 3, 4, 5
 )
 SELECT p.axis_cd, x.name AS 도로, p.axis_dir, p.link_seq, p.link_id, p.shape_src, round(p.m) AS m
-FROM p JOIN clean.road_axis x USING (axis_cd) WHERE p.m > 50 ORDER BY p.m DESC LIMIT 30;
+FROM p JOIN clean.road_axis x USING (axis_cd) WHERE p.m > 50 ORDER BY round(p.m) DESC, p.link_id LIMIT 30;
 
 \echo '# 다른 데이터의 link_id → 링크'
 WITH t AS (

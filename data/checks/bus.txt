@@ -31,17 +31,17 @@
 # 정류장 좌표: 고른 출처 · 출처끼리 어긋난 정도
    좌표출처    | 후보수 | count 
 ---------------+--------+-------
- route_stops   |      3 |    76
- route_stops   |      4 |  3001
+ route_stops   |      3 |   135
+ route_stops   |      4 |  3058
  stop_location |      1 |     1
  stop_location |      2 |    10
- stop_location |      3 |   118
- stop_location |      4 |  7870
- tdata_node    |      3 |   138
- tdata_node    |      4 |   140
+ stop_location |      3 |   190
+ stop_location |      4 |  7949
+ tdata_node    |      3 |     7
+ tdata_node    |      4 |     1
  tdata_stop    |      2 |     8
  tdata_stop    |      3 |  1750
- tdata_stop    |      4 |     4
+ tdata_stop    |      4 |     7
                |        |    79
 
  출처차 50m넘음 | 300m넘음 | 좌표없음 | 서울범위밖 
@@ -53,11 +53,11 @@
  122000746 | 강남세곡체육공원    | stop_location |       4 |   23090
  117900157 | 시흥유통상가.금천고 | route_stops   |       4 |   20087
  113900266 | 사천고가앞          | route_stops   |       4 |   14833
- 168011112 | 신공항TG(가상)      | tdata_node    |       3 |    3711
+ 168011112 | 신공항TG(가상)      | route_stops   |       3 |    3711
  120900051 | 삼성산주공정문      | route_stops   |       4 |    2376
  113900038 | S마트               | route_stops   |       4 |     982
  100900061 | 경희궁자이4단지     | route_stops   |       4 |     545
- 167010602 | 김포공항IC(가상)    | tdata_node    |       3 |     442
+ 167010602 | 김포공항IC(가상)    | route_stops   |       3 |     442
  124000237 | 고분다리시장입구    | stop_location |       3 |     442
  110000222 | 월계삼호4차아파트   | stop_location |       4 |     395
  100900071 | 영천시장            | route_stops   |       4 |     359

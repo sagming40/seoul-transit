@@ -1,0 +1,57 @@
+# 완료 기준 4: 원본 행 수 → 정제 후 행 수 (표마다)
+  원본이 여럿인 표는 주 원본만 적는다. 줄어든 이유는 비고.
+           정제표           |                              주원본                               | 원본행 | 정제행 |                               비고                               
+----------------------------+-------------------------------------------------------------------+--------+--------+------------------------------------------------------------------
+ clean.subway_station       | subwayStationMaster 역 좌표 + SearchSTNBySubwayLineInfo 노선별 역 |    799 |    799 | 노선별 역 목록 = 역 기준(799). 좌표만 있는 GTX-A 삼성 1개는 빠짐
+ clean.subway_rt_station    | 실시간 위치 · 도착 스냅샷 statnId                                 |        |    692 | 스냅샷 한 장에서 모은 고유 ID
+ clean.bus_route            | busRouteList ∪ busRteInfo 노선                                    |    720 |    725 | 노선 목록 ∪ 경유 노선
+ clean.bus_route_stop       | busRteInfo 노선 경유                                              |  83519 |  41821 | 같은 행 두 번씩 → (노선, 순번)으로 하나
+ clean.bus_stop             | busStopLocationXyInfo 정류장 위치                                 |  11223 |  13195 | 위치 데이터 ∪ 경유 정류장 ∪ 승하차 정류장
+ clean.bus_card_route       | CardBusStatisticsServiceNew 승하차 노선                           |    684 |    684 | 노선 고유값
+ clean.road_axis            | RoadInfo 도로 축                                                  |    532 |    532 | 
+ clean.road_link            | LinkWithLoad 도로별 링크                                          |   5337 |   5337 | 
+ clean.road_spot            | SpotInfo 교통량 지점                                              |    139 |    139 | 
+ clean.subway_facility_stn  | tbTraficUndpass 시설 역 코드                                      |    299 |    299 | 고유값
+ clean.subway_ped_node      | tbTraficUndpass NODE                                              |   3491 |   3491 | 
+ clean.subway_ped_link      | tbTraficUndpass LINK                                              |   3072 |   3072 | 
+ clean.subway_elevator (뷰) | tbTraficElvtr                                                     |    552 |    552 | 
+ clean.subway_lift (뷰)     | tbTraficEntrcLft                                                  |     83 |     83 | 
+
+# 완료 기준 3: 좌표가 서울 범위(위도 37.4 ~ 37.7, 경도 126.7 ~ 127.2) 밖인 행 (표마다)
+  지하철 · 버스 노선은 수도권 전체를 다녀서 범위 밖이 정상이다. 도로 링크 57개는 부천 · 성남 · 용인 · 평택 쪽 축 연장.
+                표                 |  행   | 좌표있음 | 범위밖 
+-----------------------------------+-------+----------+--------
+ clean.subway_station              |   799 |      799 |    264
+ clean.bus_stop                    | 13195 |    13116 |    517
+ clean.bus_route (선, 일부라도 밖) |   725 |      723 |     69
+ clean.road_link (선, 일부라도 밖) |  5337 |     5337 |     57
+ clean.road_spot                   |   139 |      139 |      0
+ clean.subway_ped_node             |  3491 |     3491 |      0
+ clean.subway_ped_link             |  3072 |     3072 |      0
+
+  서울 밖 역: 노선별
+     노선     | 범위밖 | 역  
+--------------+--------+-----
+ 01호선       |     53 | 102
+ 수인분당선   |     42 |  63
+ 경의선       |     22 |  57
+ 인천2호선    |     20 |  27
+ 04호선       |     18 |  51
+ 인천선       |     16 |  33
+ 용인경전철   |     15 |  15
+ 의정부경전철 |     15 |  15
+ 경춘선       |     14 |  25
+ 경강선       |     12 |  12
+ 신분당선     |      9 |  16
+ 서해선       |      7 |  21
+ 공항철도     |      7 |  14
+ 김포도시철도 |      5 |  10
+ GTX-A        |      4 |   9
+ 05호선       |      3 |  56
+ 07호선       |      2 |  53
+
+  좌표 없는 버스 정류장(승하차 통계에만 있는 정류장)
+ 좌표없음 
+----------
+       79
+

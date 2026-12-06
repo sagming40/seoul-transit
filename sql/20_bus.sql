@@ -93,7 +93,8 @@ scored AS (
 ),
 best AS (
   SELECT DISTINCT ON (node_id) node_id, src AS coord_src, g AS geom, others + 1 AS coord_n
-  FROM scored ORDER BY node_id, dsum, pri
+  -- 거리 합은 1mm로 반올림해 비교한다: 같은 좌표인 후보끼리 부동소수점 끝자리로 갈리면 다시 돌릴 때마다 출처가 바뀐다
+  FROM scored ORDER BY node_id, round(dsum::numeric, 3), pri
 ),
 spread AS (SELECT node_id, round(max(dmax))::int AS coord_spread_m FROM scored GROUP BY node_id)
 SELECT ids.node_id,

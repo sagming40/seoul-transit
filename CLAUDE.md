@@ -8,7 +8,7 @@
 
 ## 확정된 것
 - 정제 데이터는 PostgreSQL + PostGIS(Docker, `compose.yaml`, 포트 5441)에 둔다. 파이썬은 CSV로 풀기까지, 넣기 · 정제는 `psql` + `.sql` — [decisions/0001](docs/decisions/0001-postgres-postgis.md).
-- 역 기준 키(역명 + 호선)는 아직 **제안** 단계다.
+- 역 기준 키(역명 + 호선)는 아직 **제안** 단계다. 정제(`clean.subway_station`)는 `STATION_CD`를 행 키로, (역명, 호선)을 찾는 열쇠로 썼다(799개 모두 둘 다 겹치지 않음, 2026-12-06).
 - 데이터 수집 · 분석 스크립트는 Python 표준 라이브러리만 쓴다(2026-12-06 시작부터, 새 의존성 없음).
 
 - **제안을 확정으로 적지 않는다.** Claude가 추천한 것은 사용자가 OK할 때까지 decisions에 적지 않는다. PLAN에 적을 땐 "제안"으로 표시한다.
@@ -28,7 +28,7 @@
 | 무엇을 어떤 순서로? 완료 기준은? | [`docs/PLAN.md`](docs/PLAN.md) (진행 현황 2장, 단계 3장) |
 | 어떤 데이터가 있고 서로 어떻게 이어져? 못 받는 건? | [`docs/research/data-inventory.md`](docs/research/data-inventory.md) |
 | 서비스별 명세 · 필드 빈 값 · 연결 비율 원본 숫자는? | `data/catalog.json` · `data/profile.txt` · `data/joins.txt` · `data/tdata_joins.txt` |
-| 정제 결과가 맞게 붙었나? (연결 비율 · 안 붙은 것) | `data/checks/*.txt` — 다시 만들기 `python scripts/db.py load` → `run sql/10_subway.sql sql/20_bus.sql sql/30_road.sql sql/40_facility.sql` → `check subway bus road facility` |
+| 정제 결과가 맞게 붙었나? (연결 비율 · 안 붙은 것) | `data/checks/*.txt` — 다시 만들기 `python scripts/db.py load` → `run sql/10_subway.sql sql/20_bus.sql sql/30_road.sql sql/40_facility.sql` → `check subway bus road facility m0` (M0 완료 기준 한눈에: `data/checks/m0.txt`) |
 | 왜 이렇게 정했어? | [`docs/decisions/`](docs/decisions/README.md) |
 
 **문서 규칙** — 기본은 전역 설정의 "문서 체계" 절이다. 이 저장소에서 전역과 다르게 둔 것은 없다(`docs/research/`는 전역 "스택 고를 때"가 정한 조사 메모 자리다).
