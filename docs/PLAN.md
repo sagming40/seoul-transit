@@ -44,6 +44,6 @@
   - 닫기 점검(2026-12-06): 4개 모두 충족 — `data/checks/m0.txt`, [archive/DEVLOG_M0.md](archive/DEVLOG_M0.md) "M0 닫기 전 점검"
 
 ### M1 · 만들 것 정하기
-- [ ] 1장의 후보 셋 중 고르기 (정제 데이터로 무엇이 되는지 보고) — 비교 [research/m1-candidates.md](research/m1-candidates.md), 제안: 역세권 분석
-- [ ] 버스 실시간(공공데이터포털 키)이 필요한지 정하기
+- [x] 1장의 후보 셋 중 고르기 (정제 데이터로 무엇이 되는지 보고) — 비교 [research/m1-candidates.md](research/m1-candidates.md) → **출퇴근 판 + 대안** ([decisions/0002](decisions/0002-commute-board.md)), 역세권 분석은 후보로 남김
+- [x] 버스 실시간(공공데이터포털 키)이 필요한지 정하기 → 필요, 경로 하나라 개발계정으로 충분(decisions/0002)
 - **완료 기준**: 고른 것과 이유가 `decisions/`에 있음

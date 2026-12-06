@@ -9,3 +9,4 @@
 | 번호 | 결정 | 상태 |
 |---|---|---|
 | [0001](0001-postgres-postgis.md) | 정제 데이터는 PostgreSQL + PostGIS(Docker), 파이썬은 psql을 거쳐 넣는다 | 채택 |
+| [0002](0002-commute-board.md) | 처음 만들 것은 "출퇴근 판 + 대안"(나 혼자 쓰는 것), 버스 실시간은 개발계정 | 채택 |
