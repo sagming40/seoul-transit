@@ -1,0 +1,219 @@
+[
+ {
+  "op": "arrive/getArrInfoByRouteAll",
+  "params": {
+   "busRouteId": "101900002"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "arrive/getArrInfoByRoute",
+  "params": {
+   "stId": "101000012",
+   "busRouteId": "101900002",
+   "ord": "1"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "arrive/getLowArrInfoByStId",
+  "params": {
+   "stId": "101000012"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "buspos/getBusPosByRtid",
+  "params": {
+   "busRouteId": "101900002"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "buspos/getLowBusPosByRtid",
+  "params": {
+   "busRouteId": "101900002"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "stationinfo/getStationByUid",
+  "params": {
+   "arsId": "02104"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "stationinfo/getRouteByStation",
+  "params": {
+   "arsId": "02104"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "stationinfo/getStationByName",
+  "params": {
+   "stSrch": "서울역"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "stationinfo/getStationByPos",
+  "params": {
+   "tmX": "126.969153",
+   "tmY": "37.556235",
+   "radius": 300
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "busRouteInfo/getBusRouteList",
+  "params": {
+   "strSrch": "740"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "busRouteInfo/getRouteInfo",
+  "params": {
+   "busRouteId": "101900002"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "busRouteInfo/getStaionByRoute",
+  "params": {
+   "busRouteId": "101900002"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "busRouteInfo/getRoutePath",
+  "params": {
+   "busRouteId": "101900002"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "pathinfo/getLocationInfo",
+  "params": {
+   "stSrch": "서울역"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "pathinfo/getPathInfoByBusNSub",
+  "params": {
+   "startX": "126.9707",
+   "startY": "37.5547",
+   "endX": "127.0276",
+   "endY": "37.4979"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "pathinfo/getPathInfoByBus",
+  "params": {
+   "startX": "126.9707",
+   "startY": "37.5547",
+   "endX": "127.0276",
+   "endY": "37.4979"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ },
+ {
+  "op": "pathinfo/getPathInfoBySubway",
+  "params": {
+   "startX": "126.9707",
+   "startY": "37.5547",
+   "endX": "127.0276",
+   "endY": "37.4979"
+  },
+  "http": 401,
+  "code": "Unauthorized",
+  "message": "유효하지 않은 서비스키입니다: 등록되지 않은 서비스키",
+  "rows": 0,
+  "fields": [],
+  "sample": []
+ }
+]
