@@ -31,7 +31,7 @@
 - [x] 필드별 빈 값 · 연결 열쇠 실측 (`profile.py` · `joins.py`), 조사 문서 정리
 - [x] 서울 키로 못 받는 것 보완(공공데이터포털 버스 API · 파일) · T-Data 훑기 *(계획에 없던 작업)*
 - [x] 정제 저장 형식 정하기 → PostgreSQL + PostGIS(Docker), psql 경유 ([decisions/0001](decisions/0001-postgres-postgis.md))
-- [ ] DB 컨테이너 띄우고 PostGIS 확인(`SELECT postgis_full_version()`)
+- [x] DB 컨테이너 띄우고 PostGIS 확인 — PostgreSQL 18.7 · PostGIS 3.7.0, EPSG:5181 (200000, 500000) → (127, 38)
 - [ ] 역 연결표: 역명+호선 ↔ `STATION_CD` ↔ `FR_CODE` ↔ 실시간 `statnId` ↔ 시설 코드, 표기 차이 별칭 표
 - [ ] 버스 정류장 · 노선 · 노선별 정류장 순서 (뒤바뀐 필드 바로잡기). 제안: 정류장 좌표 · 노선 선 모양은 T-Data 정류장 정보 · 노선별 경유노드로 채움(data-inventory 4.3)
 - [ ] 도로 링크 · 링크 선 모양 (보간점 + `LinkVerInfo`, TM → 위경도)
