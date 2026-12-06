@@ -41,7 +41,7 @@
 git status              # 커밋 안 된 변경이 있으면 먼저 사용자에게 알린다
 git pull --ff-only      # 다른 기기에서 push한 것 받기. 실패하면 멈추고 원인 보고
 ```
-그다음 DEVLOG "현재 상태"를 읽는다. `.env`가 없거나 키가 비어 있으면 사용자에게 넣어 달라고 한다(`PGPASSWORD`는 로컬 DB용이라 아무 값이나 된다). 정제 작업이면 Docker Desktop을 켜고 `docker compose up -d`. 이 기기가 아래 "기기" 표에서 비어 있으면 경로 · 도구를 물어 채운다.
+그다음 DEVLOG "현재 상태"를 읽는다. `.env`가 없거나 키가 비어 있으면 사용자에게 넣어 달라고 한다(`PGPASSWORD`는 로컬 DB용이라 아무 값이나 된다). 정제 작업이면 Docker Desktop을 켜고 `docker compose up -d`. `PGPASSWORD`는 볼륨을 처음 만들 때만 DB에 들어간다 — 나중에 `.env`를 바꾸면 컨테이너 안에서 `ALTER USER transit PASSWORD ...`로 맞춘다(값은 stdin으로 넘기고 찍지 않는다). 이 기기가 아래 "기기" 표에서 비어 있으면 경로 · 도구를 물어 채운다.
 
 ## 끝날 때
 - DEVLOG: 맨 위에 날짜 블록을 더하고 "현재 상태"를 고친다(형식은 전역 "PLAN · DEVLOG").
