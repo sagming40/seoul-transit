@@ -36,7 +36,22 @@ TOPIS = [  # (저장 이름, apndFileNm, apndFilePathNm, bdwrSeq, blbdDivCd)
     ("TOPIS_교통량_202609.xlsx", "09월 서울시 교통량 조사자료(2026).xlsx", "179196448990373363098567641048.xlsx", "6230", "08"),
     ("TOPIS_교통량_202610.xlsx", "10월 서울시 교통량 조사자료(2026).xlsx", "179454567926875940541793492247.xlsx", "6319", "08"),
 ]
-TDATA = [("TDATA_대표노선정보.csv", "10252")]
+TDATA = [  # (저장 이름, 파일 ID) — 파일 ID는 trafficdataviewfile.do?data_id= 페이지의 filedata_selectbox option 값
+    ("TDATA_대표노선정보.csv", "10252"),
+    ("TDATA_지하철역_GEOM.csv", "10229"),      # data_id 36
+    ("TDATA_노선별좌표정보.csv", "10249"),      # 56
+    ("TDATA_노선링크.csv", "10250"),            # 57
+    ("TDATA_노선정보.csv", "10246"),            # 53
+    ("TDATA_노드정보.csv", "10206"),            # 13
+    ("TDATA_정류장정보.csv", "10257"),          # 64
+    ("TDATA_구간정보.csv", "10254"),            # 61
+    ("TDATA_노선별경유노드.csv", "10251"),      # 58
+    ("TDATA_구간링크.csv", "10255"),            # 62 (61MB)
+    ("TDATA_1시간소통정보_구간별.csv", "10208"),  # 15 (77MB)
+    ("TDATA_재차인원_노선_구간.csv", "10218"),   # 25
+    ("TDATA_노선구간속도_시간.csv", "10232"),    # 39
+]
+# 일 단위 zip(지하철 출도착 data_id 20007 · 교통카드 이용 20006)은 하루치가 0.5 ~ 0.9GB라 받지 않았다.
 
 
 def fetch(name, url, data=None):
