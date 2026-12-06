@@ -1,0 +1,19 @@
+# 정제 데이터 DB — decisions/0001. 비밀번호는 .env 의 PGPASSWORD.
+#   docker compose up -d      # 띄우기 (처음엔 이미지를 받는다)
+#   psql -h 127.0.0.1 -p 5441 -U transit transit
+services:
+  db:
+    image: postgis/postgis:18-3.7
+    container_name: seoul-transit-db
+    environment:
+      POSTGRES_DB: transit
+      POSTGRES_USER: transit
+      POSTGRES_PASSWORD: ${PGPASSWORD:?.env에 PGPASSWORD를 넣어야 한다}
+    ports:
+      - "127.0.0.1:5441:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql   # PostgreSQL 18 이미지부터 볼륨 위치가 여기다
+    restart: unless-stopped
+
+volumes:
+  pgdata:

@@ -7,7 +7,8 @@
 **seoul-transit**: 서울 열린데이터 광장의 교통 데이터(버스 · 도로소통 · 지하철 운행 · 지하철역)를 모아 서로 연결된 정제 데이터로 만든다. 그걸로 무엇을 만들지(라이브 맵 · 역세권 분석 · 출퇴근 판 등)는 아직 정하지 않았다 — [PLAN 1장](docs/PLAN.md).
 
 ## 확정된 것
-- 아직 decisions 없음. 정제 저장 형식(SQLite 파일 하나)과 역 기준 키(역명 + 호선)는 **제안** 단계다.
+- 정제 데이터는 PostgreSQL + PostGIS(Docker, `compose.yaml`, 포트 5441)에 둔다. 파이썬은 CSV로 풀기까지, 넣기 · 정제는 `psql` + `.sql` — [decisions/0001](docs/decisions/0001-postgres-postgis.md).
+- 역 기준 키(역명 + 호선)는 아직 **제안** 단계다.
 - 데이터 수집 · 분석 스크립트는 Python 표준 라이브러리만 쓴다(2026-12-06 시작부터, 새 의존성 없음).
 
 - **제안을 확정으로 적지 않는다.** Claude가 추천한 것은 사용자가 OK할 때까지 decisions에 적지 않는다. PLAN에 적을 땐 "제안"으로 표시한다.
@@ -26,7 +27,8 @@
 | 지금 어디까지 왔고 바로 다음에 뭘 해? | [`docs/DEVLOG.md`](docs/DEVLOG.md) "현재 상태" |
 | 무엇을 어떤 순서로? 완료 기준은? | [`docs/PLAN.md`](docs/PLAN.md) (진행 현황 2장, 단계 3장) |
 | 어떤 데이터가 있고 서로 어떻게 이어져? 못 받는 건? | [`docs/research/data-inventory.md`](docs/research/data-inventory.md) |
-| 서비스별 명세 · 필드 빈 값 · 연결 비율 원본 숫자는? | `data/catalog.json` · `data/profile.txt` · `data/joins.txt` |
+| 서비스별 명세 · 필드 빈 값 · 연결 비율 원본 숫자는? | `data/catalog.json` · `data/profile.txt` · `data/joins.txt` · `data/tdata_joins.txt` |
+| 왜 이렇게 정했어? | [`docs/decisions/`](docs/decisions/README.md) |
 
 **문서 규칙** — 기본은 전역 설정의 "문서 체계" 절이다. 이 저장소에서 전역과 다르게 둔 것은 없다(`docs/research/`는 전역 "스택 고를 때"가 정한 조사 메모 자리다).
 
@@ -38,7 +40,7 @@
 git status              # 커밋 안 된 변경이 있으면 먼저 사용자에게 알린다
 git pull --ff-only      # 다른 기기에서 push한 것 받기. 실패하면 멈추고 원인 보고
 ```
-그다음 DEVLOG "현재 상태"를 읽는다. `.env`가 없거나 키가 비어 있으면 사용자에게 넣어 달라고 한다. 이 기기가 아래 "기기" 표에서 비어 있으면 경로 · 도구를 물어 채운다.
+그다음 DEVLOG "현재 상태"를 읽는다. `.env`가 없거나 키가 비어 있으면 사용자에게 넣어 달라고 한다(`PGPASSWORD`는 로컬 DB용이라 아무 값이나 된다). 정제 작업이면 Docker Desktop을 켜고 `docker compose up -d`. 이 기기가 아래 "기기" 표에서 비어 있으면 경로 · 도구를 물어 채운다.
 
 ## 끝날 때
 - DEVLOG: 맨 위에 날짜 블록을 더하고 "현재 상태"를 고친다(형식은 전역 "PLAN · DEVLOG").
