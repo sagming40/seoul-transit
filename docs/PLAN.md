@@ -46,4 +46,4 @@
 ### M1 · 만들 것 정하기
 - [x] 1장의 후보 셋 중 고르기 (정제 데이터로 무엇이 되는지 보고) — 비교 [research/m1-candidates.md](research/m1-candidates.md) → **출퇴근 판 + 대안** ([decisions/0002](decisions/0002-commute-board.md)), 역세권 분석은 후보로 남김
 - [x] 버스 실시간(공공데이터포털 키)이 필요한지 정하기 → 필요, 경로 하나라 개발계정으로 충분(decisions/0002)
-- **완료 기준**: 고른 것과 이유가 `decisions/`에 있음
+- **완료 기준**: 고른 것과 이유가 `decisions/`에 있음 — 충족(decisions/0002). 닫기 점검 전, 스택 결정과 함께 회사 PC에서

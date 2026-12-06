@@ -7,12 +7,34 @@
 | 항목 | 내용 |
 |---|---|
 | 단계 | M1 · 만들 것 정하기 |
-| 진행 중 | M1 작업 끝: 출퇴근 판 + 대안으로 결정([decisions/0002](decisions/0002-commute-board.md)) |
-| 다음에 할 일 | 스택 고르기([research/stack-candidates.md](research/stack-candidates.md), 제안 Kotlin + Compose + Glance) → M1 닫기 점검 → M2 설계(디자인 방향 · 목업, 출퇴근 경로 받기) |
-| 회사 PC에서 할 것 | stack-research `stacks/mobile.md` 깊은 조사(다른 층과 같은 절) |
-| 기기별로 할 일 | 다른 기기는 `.env`에 키 3개 + `PGPASSWORD`(아무 값)를 넣어야 함 |
+| 진행 중 | M1 작업 끝(출퇴근 판 + 대안, [decisions/0002](decisions/0002-commute-board.md)), M1 닫기 점검 전 |
+| 다음에 할 일 | **회사 PC에서**: stack-research `stacks/mobile.md` 깊은 조사 → 스택 고르기([research/stack-candidates.md](research/stack-candidates.md), 제안 Kotlin + Compose + Glance) → M1 닫기 점검 → M2 설계 |
+| 기기별로 할 일 | 회사 PC: 처음 여는 기기라 CLAUDE.md "기기" 표 채우기, `.env`에 키 3개 + `PGPASSWORD`, Docker로 DB 띄우고 `db.py load` → `run sql/10 ~ 40`, Android SDK 없음(DEVTOOLS) |
 
 ---
+
+## 2026-12-06 (12) · 세션 마무리 — 이후 작업은 회사 PC로 (집 PC)
+
+### 한 일
+- 사용자 결정: 스택은 회사 PC에서 모바일 스택 깊은 조사를 마친 뒤 정하고, 그 뒤 작업도 회사 PC에서 한다(사용량 · 판단이 많이 드는 일은 회사 PC로 — 전역 "이 기기와 계정").
+- 이 세션(M0 닫은 뒤): DB 비밀번호를 `.env`에 맞춤(HeidiSQL 연결됨), M1 후보 비교 → 출퇴근 판 + 대안 결정, 열차 위치 · 연착 계산 가능 여부 확인, 스택 후보 정리.
+
+### 막힌 것
+- 증상: `.env`의 `PGPASSWORD`를 바꾼 뒤 HeidiSQL · `db.py` 모두 `password authentication failed`. 원인: `POSTGRES_PASSWORD`는 볼륨을 처음 만들 때만 DB에 들어간다. 해결: 컨테이너 안(로컬 trust)에서 `ALTER USER transit PASSWORD`, 값은 stdin으로 넘김. `db.py`로 `clean.subway_station` 799행 읽힘. 배운 것: CLAUDE.md "시작할 때"에 적어 둠.
+
+### 이번 세션 커밋
+- `2fcab66` docs: M0 닫기 (✅ 2026-12-06)
+- `caf174c` docs: PGPASSWORD를 바꿨을 때 DB 비밀번호 맞추는 법
+- `1a3585a` docs: M1 후보 비교 (라이브 맵 · 역세권 분석 · 출퇴근 판)
+- `d69c6d0` docs: M1 후보 더 보기
+- `8c27884` docs: M1 후보 D — 내 경로 열차 위치 · 도착 예정 가능 여부
+- `89ff093` docs: M1 결정 — 출퇴근 판 + 대안 (decisions/0002)
+- `54e7f14` docs: 출퇴근 판 스택 후보 (안드로이드 · 위젯)
+- stack-research `34af327` docs: 모바일 스택 짧은 판
+
+### 다음에 할 일 (회사 PC)
+- stack-research `stacks/mobile.md`를 다른 층과 같은 절로 채우기(후보 더: Compose Multiplatform · KMP · MAUI · Capacitor 등) → 이 저장소 스택 결정 `decisions/0003`
+- M1 닫기 점검(`milestone-close`) → M2 설계: 디자인 방향 · 목업, 포그라운드 서비스 · 알림 방식, 정적 데이터 내보내기, 출퇴근 경로 받기(커밋 안 함), 평일 출퇴근 시간에 연착 계산 실제로 돌려 보기
 
 ## 2026-12-06 (11) · 출퇴근 판 스택 후보 (집 PC)
 
