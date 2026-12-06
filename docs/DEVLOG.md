@@ -8,10 +8,23 @@
 |---|---|
 | 단계 | M1 · 만들 것 정하기 |
 | 진행 중 | M1 작업 끝(출퇴근 판 + 대안, [decisions/0002](decisions/0002-commute-board.md)), M1 닫기 점검 전 |
-| 다음에 할 일 | **회사 PC에서**: stack-research `stacks/mobile.md` 깊은 조사 → 스택 고르기([research/stack-candidates.md](research/stack-candidates.md), 제안 Kotlin + Compose + Glance) → M1 닫기 점검 → M2 설계 |
+| 다음에 할 일 | **회사 PC에서**: stack-research `stacks/mobile.md` 깊은 조사 → 스택 · 서버 여부 고르기([research/stack-candidates.md](research/stack-candidates.md), 제안 Kotlin + Compose + Glance, 처음엔 서버 없이) → M1 닫기 점검 → M2 설계 |
 | 기기별로 할 일 | 회사 PC: 처음 여는 기기라 CLAUDE.md "기기" 표 채우기, `.env`에 키 3개 + `PGPASSWORD`, Docker로 DB 띄우고 `db.py load` → `run sql/10 ~ 40`, Android SDK 없음(DEVTOOLS) |
 
 ---
+
+## 2026-12-06 (13) · 서버를 둘지 정리 (집 PC)
+
+### 한 일
+- 사용자 질문(Docker Compose ↔ Jetpack Compose, Kubernetes, 서버를 둘까)에 답하고, 서버 판단을 `docs/research/stack-candidates.md` 4장에 남겼다(옛 4장 제안은 5장으로).
+- 내용: 처음엔 서버 없이(사용자 한 명 · 경로 하나라 폰이 다 한다). 서버가 있으면 좋아지는 건 앱이 꺼져 있을 때 미리 알림(폰 백그라운드는 최소 15분 간격) · 하루 종일 연착 이력 · 키 숨기기. 비용은 INFRA.md 기준 Vultr 월 $5부터, AWS B 크레딧 $120(시드니). API 부르는 곳을 한 군데로 모아 두면 나중에 그 부분만 서버로 옮길 수 있다 *(판단)*.
+- 결정은 아니다 — 스택과 함께 회사 PC에서 정한다.
+
+### 이번 세션 커밋
+- `14f1286` docs: DEVLOG (12) 세션 마무리 — 이후 작업은 회사 PC로
+
+### 다음에 할 일
+- (12)와 같음: 회사 PC에서 모바일 스택 깊은 조사 → 스택 · 서버 여부 결정(`decisions/0003`) → M1 닫기 점검 → M2 설계
 
 ## 2026-12-06 (12) · 세션 마무리 — 이후 작업은 회사 PC로 (집 PC)
 
