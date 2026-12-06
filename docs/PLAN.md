@@ -33,7 +33,7 @@
 - [x] 정제 저장 형식 정하기 → PostgreSQL + PostGIS(Docker), psql 경유 ([decisions/0001](decisions/0001-postgres-postgis.md))
 - [x] DB 컨테이너 띄우고 PostGIS 확인 — PostgreSQL 18.7 · PostGIS 3.7.0, EPSG:5181 (200000, 500000) → (127, 38)
 - [x] 역 연결표: 역명+호선 ↔ `STATION_CD` ↔ `FR_CODE` ↔ 실시간 `statnId` ↔ 시설 코드, 표기 차이 별칭 표 — `sql/10_subway.sql`, 점검 `data/checks/subway.txt`. 역 799개 전부 좌표, 데이터 7종 99.9 ~ 100%, 시설 3종 100%, 역명 별칭 12개
-- [ ] 버스 정류장 · 노선 · 노선별 정류장 순서 (뒤바뀐 필드 바로잡기). 제안: 정류장 좌표 · 노선 선 모양은 T-Data 정류장 정보 · 노선별 경유노드로 채움(data-inventory 4.3)
+- [x] 버스 정류장 · 노선 · 노선별 정류장 순서 · 노선 선 모양 · 승하차 통계 노선 대응 — `sql/20_bus.sql`, 점검 `data/checks/bus.txt`. 노선별 정류장 좌표 100%, 승하차 정류장 → 노선 99.25%, 승하차 노선 → 노선 674/684, 선 모양 718/720
 - [ ] 도로 링크 · 링크 선 모양 (보간점 + `LinkVerInfo`, TM → 위경도)
 - [ ] 역 시설(엘리베이터 · 리프트 · 지하도) 위경도화 · 역 연결
 - **완료 기준**:

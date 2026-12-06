@@ -28,7 +28,7 @@
 | 무엇을 어떤 순서로? 완료 기준은? | [`docs/PLAN.md`](docs/PLAN.md) (진행 현황 2장, 단계 3장) |
 | 어떤 데이터가 있고 서로 어떻게 이어져? 못 받는 건? | [`docs/research/data-inventory.md`](docs/research/data-inventory.md) |
 | 서비스별 명세 · 필드 빈 값 · 연결 비율 원본 숫자는? | `data/catalog.json` · `data/profile.txt` · `data/joins.txt` · `data/tdata_joins.txt` |
-| 정제 결과가 맞게 붙었나? (연결 비율 · 안 붙은 것) | `data/checks/*.txt` — 다시 만들기 `python scripts/db.py load` → `run sql/10_subway.sql` → `check subway` |
+| 정제 결과가 맞게 붙었나? (연결 비율 · 안 붙은 것) | `data/checks/*.txt` — 다시 만들기 `python scripts/db.py load` → `run sql/10_subway.sql sql/20_bus.sql` → `check subway bus` |
 | 왜 이렇게 정했어? | [`docs/decisions/`](docs/decisions/README.md) |
 
 **문서 규칙** — 기본은 전역 설정의 "문서 체계" 절이다. 이 저장소에서 전역과 다르게 둔 것은 없다(`docs/research/`는 전역 "스택 고를 때"가 정한 조사 메모 자리다).
