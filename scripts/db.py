@@ -32,10 +32,10 @@ def env():
 
 def psql(*args, capture=False):
     cmd = ["psql", "-X", "-q", "-v", "ON_ERROR_STOP=1", *args]
-    r = subprocess.run(cmd, env=env(), cwd=ROOT, capture_output=capture, text=True, encoding="utf-8")
+    r = subprocess.run(cmd, env=env(), cwd=ROOT, capture_output=capture, text=True, encoding="utf-8", errors="replace")
     if r.returncode:
         if capture:
-            sys.stderr.write(r.stderr)
+            sys.stderr.write(r.stderr or "")
         sys.exit(f"psql 실패: {' '.join(args)[:120]}")
     return r.stdout if capture else None
 
