@@ -8,10 +8,26 @@
 |---|---|
 | 단계 | M1 · 만들 것 정하기 |
 | 진행 중 | M1 작업 끝: 출퇴근 판 + 대안으로 결정([decisions/0002](decisions/0002-commute-board.md)) |
-| 다음에 할 일 | M1 닫기 점검 → M2 설계(화면을 어디에 띄울지 · 스택은 stack-research부터, 사용자 출퇴근 경로 받기) |
+| 다음에 할 일 | 스택 고르기([research/stack-candidates.md](research/stack-candidates.md), 제안 Kotlin + Compose + Glance) → M1 닫기 점검 → M2 설계(디자인 방향 · 목업, 출퇴근 경로 받기) |
+| 회사 PC에서 할 것 | stack-research `stacks/mobile.md` 깊은 조사(다른 층과 같은 절) |
 | 기기별로 할 일 | 다른 기기는 `.env`에 키 3개 + `PGPASSWORD`(아무 값)를 넣어야 함 |
 
 ---
+
+## 2026-12-06 (11) · 출퇴근 판 스택 후보 (집 PC)
+
+### 한 일
+- 사용자: 이번엔 폰 화면이 주라 스택부터 정하자, 참고는 개인 개발자의 모바일 앱 '실시간지하철'(느낌만 참고, 화면을 따라 만들지 않는다). 폰은 **안드로이드**, 위젯 · 알림은 **있으면 좋음**, 모바일 스택 조사는 **필요한 것만 짧게, 깊이는 회사 PC**.
+- stack-research에 모바일 층이 없어서 `stacks/mobile.md` 짧은 판을 넣었다(stack-research `34af327`): Kotlin + Compose · Flutter · React Native · PWA, 버전은 Google Maven · GitHub · Flutter 릴리스 JSON · pub.dev · npm으로 확인.
+- 이 프로젝트 비교 → `docs/research/stack-candidates.md`. 제안: Kotlin + Jetpack Compose + Glance.
+
+### [설계]
+- 위젯 화면은 Flutter든 RN이든 결국 안드로이드 쪽 코드다(Flutter `home_widget` 문서 "Setup Android" = Glance 또는 XML).
+- 위젯은 30분(`updatePeriodMillis`) · 15분(WorkManager)보다 자주 스스로 갱신되지 않는다(공식 문서) → 출퇴근 중 실시간 표시는 포그라운드 서비스 + 계속 갱신되는 알림으로 *(판단)*.
+- 서울 API가 `http://`라 안드로이드 평문 HTTP 허용 설정이 두 호스트에 필요하다. 키는 빌드 설정에서 읽고 커밋하지 않는다.
+
+### 다음에 할 일
+- 사용자가 스택을 고르면 `decisions/0003` → M1 닫기 점검 → M2 설계
 
 ## 2026-12-06 (10) · M1 결정: 출퇴근 판 + 대안 (집 PC)
 
